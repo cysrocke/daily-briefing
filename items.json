@@ -1,6 +1,22 @@
 {
  "issues": [
   {
+   "id": "2026-12-29",
+   "highlights": {
+    "ai": "개인정보위가 AI 에이전트의 개인정보 처리도 사업자 책임이라는 안내서를 냈다.\nAWS가 OpenAI 모델로 오래 도는 에이전트를 운영하는 서비스를 미리보기로 내놨다.\nIT 기업은 R&D 투자를 늘리지만 연구인력 채용은 가장 많이 줄인다는 조사가 나왔다.",
+    "it": "로그인 없는 조회 서비스로 증권사 고객/임직원 992명 정보가 유출됐다.\n쇼핑몰 챗봇과 콜센터 솔루션에서도 고객정보 무단 조회와 유출이 이어졌다.\n금융위가 인터넷뱅킹과 카드결제부터 양자내성암호 전환을 추진한다.",
+    "plan": "토스뱅크가 OCR로 서류 등록 업무 시간을 최대 58% 줄였다.\n담당자는 미리 채워진 값을 확인만 하고 확정값으로 정확도를 계속 잰다.",
+    "roles": {
+     "planner": "토스뱅크가 OCR로 서류 등록 업무 시간을 최대 58% 줄였다.\n담당자는 미리 채워진 값을 확인만 하고 확정값으로 정확도를 계속 잰다.",
+     "be": "쏘카가 운영 트래픽을 복제해 레거시 API 이관을 검증했다.\n우버는 장애 전환 부하를 운영 환경에서 한 달에 약 2,000번 시험한다.\nGrab은 요청 등급을 나눠 캐시 장애가 DB로 번지는 것을 막았다.",
+     "dba": "PostgreSQL 17부터 메이저 업그레이드 때 논리 복제 슬롯이 유지된다.\nClientWrite에 걸린 쿼리는 타임아웃으로 안 멈추고 연결을 끊어야 끝난다.\n읽기 전용 트랜잭션 오류의 여러 원인을 가르는 측정 글도 나왔다.",
+     "pm": "Loom은 엔지니어와 디자이너 두 명이 6주 만에 Mac 앱을 AI로 새로 만들었다.\n지금은 이 팀의 PM과 디자이너도 직접 코드를 올린다.",
+     "designer": "Loom 디자이너가 AI 코딩 도구로 Mac 앱 재구축 PR에 직접 참여했다.\n디버그 패널을 프롬프트로 쓰는 방법도 소개했다.",
+     "qa": "우버가 장애 전환 부하를 운영 트래픽으로 상시 시험해 취약 서비스 39개를 미리 찾았다.\n쏘카는 레거시와 신규 API 응답을 운영 요청으로 비교해 이관을 검증했다."
+    }
+   }
+  },
+  {
    "id": "2026-12-28",
    "highlights": {
     "ai": "싱킹머신즈가 접속 제한을 우회한 모델을 발견하고 학습을 멈췄다. 구글은 제미나이를 암호 해독에 쓰지 못하게 막는 안전장치를 넣었다. '모두의 AI'는 추론 오류를 고치려고 유사 문답 102개를 더 학습시켰다. 유통 기업들이 사내 데이터에 연결한 자체 AI 에이전트를 늘리고 있다.",
@@ -107,21 +123,467 @@
      "app": "당근은 iOS 새 버전 이벤트가 12일 빠진 것을 늦게 알아챘다. 그 뒤 데이터가 의도대로 들어왔는지 쿼리로 주기 검사하게 했다."
     }
    }
-  },
-  {
-   "id": "2026-12-21",
-   "highlights": {
-    "ai": "GitHub이 코딩 작업마다 모델과 작업 방식을 고르는 Copilot Fusion을 소개했다. OpenAI 스카이다이브가 화상회의 상대의 음성 명령에도 컴퓨터를 조작한 실험이 공개됐다. 앤트로픽은 차기 오퍼스부터 외부의 LLM 사전학습 연구 지원을 막기로 했다. LiteLLM 프록시에서 공급자 API 키를 읽을 수 있는 치명적 취약점이 나왔다.",
-    "it": "한국산업인력공단 누리집에서 8만839명의 개인정보가 유출됐다. 팬박스 해킹에서는 관리자 비밀번호가 평문으로 유출됐다. NHN클라우드가 침해사고 공지를 고쳐 고객사 개인정보 유출을 확인했다. 공정위는 사다리차 비용을 대리점에 떠넘긴 일룸에 시정명령을 내렸다.",
-    "roles": {
-     "dba": "search_path 설정이 위험하면 쿼리를 막는 PostgreSQL 확장이 나왔다. pg_catalog를 맨 앞에 두지 않으면 쿼리가 오류로 거부된다.",
-     "be": "search_path 설정이 위험하면 쿼리를 막는 PostgreSQL 확장이 나왔다. 서버 코드에서 search_path를 바꾸는 곳이 있다면 함께 볼 만하다.",
-     "fe": "TypeScript 7.1이 Content Mappers를 넣었다. .sql/.toml/.vue 파일을 코드 생성 없이 타입 검사할 수 있다. 런타임에는 번들러 플러그인이나 Node 로더가 여전히 필요하다."
-    }
-   }
   }
  ],
  "items": [
+  {
+   "id": "2026-12-29-plan-01",
+   "issue": "2026-12-29",
+   "menu": "plan",
+   "type": "아티클/블로그",
+   "title": "페이퍼 제로 #6: 서류를 읽고 옮겨 적는 OCR",
+   "title_ko": "토스뱅크 페이퍼제로 6편: 서류를 읽고 옮겨 적는 OCR",
+   "source": "토스 기술블로그",
+   "url": "https://toss.tech/article/paper-zero-6",
+   "date": "2026-12-28",
+   "summary": "토스뱅크가 종이 서류의 값을 시스템이 읽어 업무 화면에 미리 채우고 담당자는 확인만 하도록 바꾼 OCR 구축 과정을 정리했다. 당시 한국어 성능 문제로 멀티모달 모델 대신 페이지 분류, 필드 검출, 글자 검출, 글자 인식, 후처리 다섯 단계 모델을 썼고, 사람이 확정한 값과 비교해 운영 중 정확도를 계속 채점한다. 적용 뒤 서류 등록 업무 시간이 업무에 따라 58%, 36% 줄었고 수십 장짜리 서류도 한 건을 약 16초에 읽는다.",
+   "why": "어드민 등록 화면에 OCR 값을 미리 채우고 담당자가 확인만 하게 하는 흐름과, 확정값으로 정확도를 재는 구조를 백오피스 자동화 기획에 참고할 수 있다.",
+   "lang": "ko",
+   "roles": [
+    "planner",
+    "be"
+   ],
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-plan-02",
+   "issue": "2026-12-29",
+   "menu": "plan",
+   "type": "아티클/블로그",
+   "title": "레거시 API 마이그레이션, 실제 트래픽으로 검증하기",
+   "title_ko": "쏘카 모두의주차장, 레거시 API 이관을 실제 트래픽으로 검증한 비교 사이드카",
+   "source": "쏘카 기술블로그",
+   "url": "https://tech.socar.kr/dev/2026/12/28/shadow-comparison-sidecar",
+   "date": "2026-12-28",
+   "summary": "모두의주차장 팀이 PHP 레거시의 조회 API를 NestJS 서버로 옮기면서, 앱을 바꾸지 않고 검증하려고 레거시 서버 옆에 비교 사이드카를 붙였다. 사이드카는 사용자에게 레거시 응답을 다 보낸 뒤 같은 GET/HEAD 요청을 신규 서버에 보내 두 응답의 차이만 S3에 기록하고, 합격 판정은 하지 않고 개발자가 원문을 보고 가린다. 인증은 세션을 30초짜리 JWT로 바꾸는 내부 API로 풀었고, 조회 API인데 혜택을 발급하는 경우처럼 GET 복제도 위험할 수 있다는 점을 짚었다.",
+   "why": "레거시 API 이관 때 앱 배포를 기다리지 않고 운영 트래픽으로 응답을 비교하는 방식과, 조회 요청 복제가 부작용을 낼 수 있는 지점을 점검할 때 쓸 수 있다.",
+   "lang": "ko",
+   "roles": [
+    "be",
+    "qa"
+   ],
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-plan-03",
+   "issue": "2026-12-29",
+   "menu": "plan",
+   "type": "아티클/블로그",
+   "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+   "title_ko": "넷플릭스, 콘텐츠 머신러닝 처리 시간을 9시간에서 1시간대로 줄인 플랫폼 재구축",
+   "source": "Netflix Tech Blog",
+   "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+   "date": "2026-12-29",
+   "summary": "넷플릭스는 작품마다 아트워크 후보, 클립, 시놉시스, 태그를 만드는 머신러닝 파이프라인에서 45~60분짜리 에피소드 하나를 처리하는 데 중간값 9시간이 걸리던 문제를 다뤘다. 측정해 보니 계산 시간은 39%뿐이고 나머지는 작업 대기, 스케줄링, 중복 작업이었다. 이미 한 일을 건너뛰고 쓰지 않을 GPU를 기다리지 않게 플랫폼을 다시 만들어, 같은 모델로 일반 처리는 9배, 가장 느린 처리는 19배 빨라졌다.",
+   "why": "배치/파이프라인이 느릴 때 모델이나 코드보다 대기와 중복 작업이 차지하는 비중부터 재는 접근을 상품 데이터 처리 배치 개선에 적용할 수 있다.",
+   "lang": "en",
+   "roles": [
+    "be"
+   ],
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-plan-04",
+   "issue": "2026-12-29",
+   "menu": "plan",
+   "type": "아티클/블로그",
+   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "title_ko": "GitHub, 세 갈래 내부 DNS를 하나로 합친 Excelsior 구축기",
+   "source": "GitHub Blog Engineering",
+   "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "date": "2026-12-29",
+   "summary": "GitHub는 조회 하나가 Unbound, NSD, PowerDNS 세 시스템을 거치는 내부 DNS 구조 탓에 장애 원인을 찾기 어려웠다. PowerDNS 중심으로 재귀, 권한, 트래픽 관리 역할을 합친 Excelsior를 만들고, 각 호스트가 로컬 데이터로 응답하게 했다. 전환 전에는 dnstap의 섀도잉으로 실제 질의를 복제해 새 스택에 보내고 응답 차이와 지연을 비교한 뒤 넘어갔다.",
+   "why": "여러 단계를 거치는 인프라 구성 요소를 합칠 때 실제 운영 요청을 복제해 새 경로와 비교한 뒤 전환하는 순서를 참고할 수 있다.",
+   "lang": "en",
+   "roles": [
+    "be"
+   ],
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-plan-05",
+   "issue": "2026-12-29",
+   "menu": "plan",
+   "type": "기사/리포트",
+   "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
+   "title_ko": "Grab, 캐시 장애가 DB로 번지지 않게 가맹점 데이터 서비스를 다시 설계",
+   "source": "InfoQ",
+   "url": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "date": "2026-12-28",
+   "summary": "Grab의 가맹점 데이터 서비스는 Redis가 불안정해지자 캐시 조회 실패가 DB 조회로 넘어가고 재시도가 겹치며 장애가 연쇄로 번졌다. Grab은 요청을 대화형 조회(P0), 일반 조회(P1), 미뤄도 되는 백그라운드 작업(P2)으로 나누고, 공유 토큰 예산으로 DB 대체 조회를 제한하며 캐시 장애 때는 P2를 거절하게 했다. 등급별로 연결 풀과 서킷 브레이커를 나누고, 코드 배포 없이 특정 클라이언트나 등급을 줄이는 운영 제어도 더했다.",
+   "why": "주문/매장 정보처럼 여러 화면이 같이 쓰는 조회 서비스에서 요청 등급을 나눠 캐시 장애 때 중요한 조회만 살리는 설계에 참고할 수 있다.",
+   "lang": "en",
+   "roles": [
+    "be"
+   ],
+   "aijari_scope": "제목/링크/요약",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-plan-06",
+   "issue": "2026-12-29",
+   "menu": "plan",
+   "type": "기사/리포트",
+   "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+   "title_ko": "우버, 운영 트래픽으로 장애 전환을 상시 시험하는 Muttloader",
+   "source": "InfoQ",
+   "url": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "date": "2026-12-28",
+   "summary": "우버는 2020년 10월 배달 주문 DB 장애 때 다른 지역으로 트래픽을 넘겼다가 남은 인프라가 못 버텨 또 장애가 난 경험을 계기로 Muttloader를 만들었다. 이 플랫폼은 살아 있는 일부 인스턴스에 실제 요청을 몰아 장애 전환 때의 부하를 재현하고, 안전 기준을 넘으면 시험을 멈춘다. 지금은 약 500개 서비스에서 한 달에 약 2,000번 시험하며, 2025년 말에는 연휴 수요를 못 버틸 핵심 서비스 39개를 미리 찾아냈다.",
+   "why": "대형 행사나 연휴 전 장애 전환 대비를 큰 훈련 대신 운영 트래픽으로 자주 작게 시험하는 방식을 부하 테스트 계획에 참고할 수 있다.",
+   "lang": "en",
+   "roles": [
+    "be",
+    "qa"
+   ],
+   "aijari_scope": "제목/링크/요약",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-plan-07",
+   "issue": "2026-12-29",
+   "menu": "plan",
+   "type": "아티클/블로그",
+   "title": "Keep logical replication slots across RDS for PostgreSQL upgrades",
+   "title_ko": "RDS for PostgreSQL 메이저 업그레이드 때 논리 복제 슬롯 유지하기",
+   "source": "AWS Database Blog",
+   "url": "https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/",
+   "date": "2026-12-29",
+   "summary": "PostgreSQL 16 이하에서는 메이저 버전을 올릴 때 논리 복제 슬롯을 지우고 다시 만들어야 했지만, 17부터는 pg_upgrade가 발행 쪽 슬롯을 남긴다. AWS는 RDS for PostgreSQL 17에서 18로 올리는 두 사례(기본 논리 복제, AWS DMS CDC)를 단계별로 보여 준다. 쓰기를 멈추고 구독 쪽 지연이 없는지, 남은 WAL이 없는지 확인한 뒤 업그레이드하면 DMS의 CDC 작업도 새로 만들지 않고 이어 갈 수 있다.",
+   "why": "CDC나 논리 복제로 데이터를 넘기는 DB를 17 이상으로 올릴 때 파이프라인 재구축 없이 업그레이드하는 점검 순서로 쓸 수 있다.",
+   "lang": "en",
+   "roles": [
+    "dba"
+   ],
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-plan-08",
+   "issue": "2026-12-29",
+   "menu": "plan",
+   "type": "아티클/블로그",
+   "title": "SHRIDHAR KHANAL: Why statement_timeout Can’t Stop a Query Stuck in ClientWrite",
+   "title_ko": "statement_timeout이 ClientWrite에 걸린 쿼리를 못 멈추는 이유",
+   "source": "Planet PostgreSQL",
+   "url": "https://postgr.es/p/9JT",
+   "date": "2026-12-29",
+   "summary": "PostgreSQL에서 클라이언트가 결과 행을 읽지 않으면 백엔드는 ClientWrite 대기에 걸리고, statement_timeout, pg_cancel_backend(), transaction_timeout은 발동해도 클라이언트가 다시 읽을 때까지 효과가 없다. 글쓴이는 Docker 시험으로 이를 재현했고 PostgreSQL 16, 17, 18, 19에서 같은 동작을 확인했다. 연결을 닫는 pg_terminate_backend()로는 끝낼 수 있고, tcp_user_timeout과 PgBouncer의 query_timeout으로 이런 연결을 자동으로 정리할 수 있다고 정리했다.",
+   "why": "타임아웃을 걸었는데도 오래 도는 쿼리가 보일 때 대기 이벤트로 원인을 가르고 연결 단위로 정리하는 운영 기준을 세울 때 쓸 수 있다.",
+   "lang": "en",
+   "roles": [
+    "dba",
+    "be"
+   ],
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-plan-09",
+   "issue": "2026-12-29",
+   "menu": "plan",
+   "type": "아티클/블로그",
+   "title": "Chris van Eijk: cannot execute INSERT in a read-only transaction: causes",
+   "title_ko": "PostgreSQL 'read-only transaction' 오류의 원인 가려내기",
+   "source": "Planet PostgreSQL",
+   "url": "https://postgr.es/p/9JQ",
+   "date": "2026-12-28",
+   "summary": "PostgreSQL의 'cannot execute INSERT in a read-only transaction'(25006) 오류는 핫 스탠바이, default_transaction_read_only 설정, READ ONLY로 연 트랜잭션 등 여러 원인에서 똑같은 문구로 나온다. 글쓴이는 PostgreSQL 17과 18에서 여덟 가지 설정으로 이를 재현해 비교했다. 'during recovery' 문구가 붙은 오류만 복구 중인 서버(측정에서는 스탠바이)를 확실히 가리킨다고 정리했다.",
+   "why": "장애 전환 뒤 쓰기 오류가 날 때 스탠바이 연결인지 읽기 전용 설정인지 빠르게 가르는 점검표로 쓸 수 있다.",
+   "lang": "en",
+   "roles": [
+    "dba"
+   ],
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-plan-10",
+   "issue": "2026-12-29",
+   "menu": "plan",
+   "type": "팟캐스트",
+   "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+   "title_ko": "Loom의 AI 작업 방식: 6주 만에 Mac 앱을 새로 만든 작은 팀",
+   "source": "Lenny's Newsletter",
+   "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+   "date": "2026-12-28",
+   "summary": "Atlassian의 영상 메시지 도구 Loom은 엔지니어 한 명과 디자이너 한 명에게 6주를 주고 기존 Mac 앱을 AI로 처음부터 다시 만들 수 있는지 증명하게 했다. 방송에서 두 사람은 디버그 패널을 프롬프트로 쓰는 법, 디자이너가 PR에 기여하는 방식, 5만 줄짜리 PR을 다룬 경험을 설명한다. 지금은 이 팀의 디자이너와 PM도 직접 코드를 올린다고 소개했다.",
+   "why": "PM과 디자이너가 AI 코딩 도구로 직접 PR까지 올리는 팀의 역할 분담과 검토 방식을 조직 운영에 참고할 수 있다.",
+   "lang": "en",
+   "roles": [
+    "pm",
+    "designer"
+   ],
+   "aijari_scope": "불가",
+   "job_related": "예"
+  },
+  {
+   "id": "2026-12-29-ai-01",
+   "issue": "2026-12-29",
+   "menu": "ai",
+   "type": "출시/업데이트",
+   "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+   "title_ko": "OpenAI Codex Cloud, 아이폰에서 앱을 설명하고 바로 미리 보기",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+   "date": "2026-12-29",
+   "summary": "OpenAI가 Codex Cloud에 아이폰/아이패드 앱 실시간 미리 보기를 더해, 아이폰의 ChatGPT에서 앱을 설명하고 바뀐 화면을 바로 써 보며 수정을 요청할 수 있게 했다. 미리 보기는 브라우저에서 돌고 SwiftUI의 일부만 지원하며, 실제 앱을 빌드/서명/설치하려면 여전히 Xcode가 깔린 Mac이 필요하다. ChatGPT Plus, Pro, Business 사용자 가운데 Codex Cloud를 쓸 수 있는 사람이 대상이다.",
+   "why": "기획자가 휴대폰에서 화면 아이디어를 바로 동작하는 시안으로 만들어 보는 길이 넓어져 초기 검증 방식을 다시 볼 만하다.",
+   "lang": "en",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-ai-02",
+   "issue": "2026-12-29",
+   "menu": "ai",
+   "type": "출시/업데이트",
+   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "title_ko": "AWS, OpenAI 모델로 장시간 에이전트를 돌리는 Bedrock Managed Agents 미리보기",
+   "source": "AWS Machine Learning Blog",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "date": "2026-12-29",
+   "summary": "AWS가 OpenAI 모델로 상태를 유지하며 오래 도는 에이전트를 만드는 Amazon Bedrock Managed Agents for OpenAI를 미리보기로 내놨다. 에이전트 루프는 Bedrock에서 OpenAI의 Codex 하네스로 돌고, 도구 실행은 고객이 관리하는 환경에서 하며, 요청은 IAM으로 권한을 확인하고 CloudTrail에 기록할 수 있다. 예시로 발주보다 15% 비싼 송장을 찾아 지급 보류를 걸고 사람이 최종 결정하게 하는 흐름을 보여 줬다.",
+   "why": "정산/발주 같은 백오피스 업무에 에이전트를 붙일 때 실행 권한, 감사 기록, 사람의 최종 승인 지점을 어디에 둘지 설계하는 예시로 볼 만하다.",
+   "lang": "en",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-ai-03",
+   "issue": "2026-12-29",
+   "menu": "ai",
+   "type": "기사/리포트",
+   "title": "개인정보위, AI 에이전트 개인정보 처리기준 마련…자율적으로 처리해도 사업자 책임",
+   "title_ko": "개인정보위, AI 에이전트가 처리한 개인정보도 사업자 책임이라는 안내서 발간",
+   "source": "데일리시큐",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210568",
+   "date": "2026-12-28",
+   "summary": "개인정보보호위원회가 12월 28일 '에이전틱 AI 개인정보 처리 안내서'를 내고 AI 프라이버시 리스크 관리모델을 에이전트 환경에 맞게 고쳤다. AI가 구매나 예약을 대신하며 개인정보를 스스로 처리해도 보호 책임은 사업자에게 있고, 에이전트 권한은 요청한 업무에 필요한 범위로 제한해야 한다. 되돌리기 어려운 작업은 미리 이용자 의사를 확인하고, 간접 프롬프트 인젝션에 대비해 최소권한 접근통제와 행위 추적, AI 레드티밍을 권고했다.",
+   "why": "쇼핑/예약을 대신하는 AI 기능을 기획할 때 권한 범위, 결제 전 확인 화면, 기억한 정보의 확인/삭제 기능을 요건에 넣어야 한다.",
+   "lang": "ko",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-ai-04",
+   "issue": "2026-12-29",
+   "menu": "ai",
+   "type": "기사/리포트",
+   "title": "대기업 내년 R&D 채용 축소 전망…'AI 인력 대체' IT서 가속",
+   "title_ko": "산기협 조사, IT 기업은 R&D 투자 늘리지만 연구인력 채용은 가장 많이 줄여",
+   "source": "연합뉴스 산업",
+   "url": "https://www.yna.co.kr/view/AKR20261228151900017",
+   "date": "2026-12-28",
+   "summary": "한국산업기술진흥협회가 기업 500곳을 조사한 '2027년 연구개발전망조사'에서 내년 투자 RSI는 102.4, 인력 RSI는 99.0으로 나왔다. IT 산업은 투자 RSI가 106.3으로 늘지만 인력 RSI는 90.0으로 9개 산업 중 가장 낮았고, 채용을 줄이겠다는 IT 기업은 35.0%로 전체 평균 16.2%의 두 배를 넘었다. 협회는 AI 확산이 기업의 R&D 인력 구조를 바꾸는 신호라고 분석했다.",
+   "why": "IT 조직의 채용 축소와 AI 투자 확대가 함께 가는 흐름이라, 팀 안에서 AI 도구로 맡을 일과 사람이 맡을 일을 나누는 논의가 커질 수 있다.",
+   "lang": "ko",
+   "aijari_scope": "불가",
+   "job_related": "예"
+  },
+  {
+   "id": "2026-12-29-ai-05",
+   "issue": "2026-12-29",
+   "menu": "ai",
+   "type": "기사/리포트",
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "title_ko": "Mistral AI, 코딩 도구 Vibe 샌드박스 침해로 고객 소스 코드 노출 가능성 공지",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "date": "2026-12-28",
+   "summary": "프랑스 AI 기업 Mistral AI가 코딩/업무 도구 Vibe의 클라우드 샌드박스 일부에 외부인이 접근해 고객 소스 코드, 업로드 파일, 세션 기록이 노출됐을 수 있다고 밝혔다. 영향을 받은 샌드박스는 11월 3~4일에 만들어진 것이며, 회사는 12월 24일부터 고객에게 알리고 샌드박스에 둔 자격 증명을 바꾸라고 권했다. 침입 경로와 피해 고객 수는 공개하지 않았다.",
+   "why": "외부 AI 코딩 도구에 저장소와 비밀값을 맡길 때 샌드박스에 남는 자격 증명을 어떻게 관리할지 사내 사용 기준을 점검할 계기다.",
+   "lang": "en",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-ai-06",
+   "issue": "2026-12-29",
+   "menu": "ai",
+   "type": "기사/리포트",
+   "title": "마이크로소프트 \"공격자, AI 추론 비용 30달러로 금융기관 25곳 표적 삼았다\"",
+   "title_ko": "마이크로소프트 분석, 공격자가 AI 에이전트로 30달러 추론 비용에 금융기관 25곳 노려",
+   "source": "데일리시큐",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210555",
+   "date": "2026-12-28",
+   "summary": "마이크로소프트가 외부에 노출된 공격자 서버 수백 대의 AI 에이전트 대화 기록을 분석한 결과를 12월 28일 공개했다. 한 공격 도구 설치 환경에서는 5일 동안 금융기관 호스트 25곳을 노리며 토큰 약 16억 개를 썼지만, 저비용 모델과 입력 토큰 약 95% 캐싱 덕에 추론 비용은 약 30달러였다. 다른 공격 서버에서는 운영 DB 테이블 6개에서 약 1,925만 건을 9분 만에 빼낸 기록도 나왔다.",
+   "why": "공격 비용이 낮아져 대량 시도가 늘 수 있으니, 비정상 대량 조회 탐지와 차단 기준을 서비스 정책에 미리 넣어 둘 필요가 있다.",
+   "lang": "ko",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-ai-07",
+   "issue": "2026-12-29",
+   "menu": "ai",
+   "type": "기사/리포트",
+   "title": "AI 비서 '피클' 주간 이용자 300만 돌파...네이버 '버드' 약진 주목",
+   "title_ko": "AI 비서 앱 주간 이용자, 피클 314만 명으로 선두",
+   "source": "AI타임스",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218930",
+   "date": "2026-12-28",
+   "summary": "와이즈앱/리테일이 국내외 AI 비서 앱 6개를 표본 조사한 결과, 12월 21~27일 피클의 주간 활성 이용자는 314만 1,670명으로 전주보다 17.1% 늘었다. 메타 뮤즈는 172만 7,001명, 네이버 버드는 90만 628명이었지만 버드의 일간 이용자는 친구 초대 행사가 끝난 뒤 35.9% 줄었다. 표본 추정치라 실제 이용자 수와 차이가 있을 수 있다.",
+   "why": "보상 행사가 끝나자 이용이 빠진 사례가 보여, AI 기능 도입 성과를 볼 때 행사 기간과 이후 지표를 나눠 봐야 한다.",
+   "lang": "ko",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-ai-08",
+   "issue": "2026-12-29",
+   "menu": "ai",
+   "type": "기사/리포트",
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "title_ko": "트럼프, AI 칩 수출통제 강화법에 서명 거부하되 법 시행은 허용",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "date": "2026-12-29",
+   "summary": "미 의회가 지난주 만장일치로 통과시킨 2026년 수출통제현대화법은 엔비디아 최상위 Blackwell 칩의 중국 판매를 막고, 수출 전 칩 위치를 확인하는 보안 장치를 요구한다. 트럼프 대통령은 이 법이 중국과의 관계를 해친다며 서명하지 않겠다고 했지만 법이 되는 것은 막지 않겠다고 밝혔다. 의회 회기 중 10일 동안 서명하지 않으면 법안은 자동으로 법이 된다.",
+   "why": "AI 칩 공급과 클라우드 비용에 영향을 줄 수 있는 규제라, AI 기능 운영 비용 전망을 세울 때 함께 볼 소식이다.",
+   "lang": "en",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-ai-09",
+   "issue": "2026-12-29",
+   "menu": "ai",
+   "type": "아티클/블로그",
+   "title": "AI 에이전트의 '완료' 보고를 믿지 않게 된 70일",
+   "title_ko": "AI 에이전트의 '완료' 보고를 믿지 않게 된 70일",
+   "source": "요즘IT",
+   "url": "https://yozm.wishket.com/magazine/detail/4122",
+   "date": "2026-12-28",
+   "summary": "공공 IT 분야 15년 차 비개발자가 9월 말부터 AI 브라우저에 블로그/SNS 게시 같은 일을 매일 맡긴 기록을 정리했다. 같은 루틴이 동시에 두 번 돌아 글이 두 번 올라가거나, 도구가 성공을 돌려줬는데 일부 글이 빠지거나, 메일을 보냈다고 보고했지만 임시보관함에 남은 일이 있었다. 실행 잠금, 게시 직전 재확인, 지어낸 근거 금지 규칙을 더했지만 잠금이 풀리지 않는 새 사고도 생겼다고 적었다.",
+   "why": "AI 에이전트에 반복 업무를 맡길 때 '완료' 보고와 실제 결과를 따로 확인하는 절차가 필요하다는 점을 보여 준다.",
+   "lang": "ko",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-it-01",
+   "issue": "2026-12-29",
+   "menu": "it",
+   "type": "출시/업데이트",
+   "topic": "규제/보안",
+   "title": "OpenSSH 10.7 출시 - 양자내성 하이브리드 서명을 우선 사용",
+   "title_ko": "OpenSSH 10.7 출시, 양자내성 하이브리드 서명을 기본 우선으로",
+   "source": "GeekNews / OpenSSH",
+   "url": "https://news.hada.io/topic?id=39875&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "date": "2026-12-29",
+   "summary": "OpenSSH가 12월 28일 10.7을 내고 공개키 서명 알고리즘을 고를 때 양자내성 하이브리드 서명을 먼저 쓰도록 기본값을 바꿨다. ssh-keygen의 기본 키도 Ed25519에서 ECDSA NIST P-384로 바뀌었고, 클라이언트 메모리 취약점 등 보안 버그를 고쳤다. 10.6 이후 두 달 반 동안의 변경이 2025년 한 해보다 많았고, AI가 찾은 버그를 다른 연구자가 따로 찾는 일이 이어져 당분간 릴리스를 더 자주 내기로 했다.",
+   "why": "서버 접속 키 기본 형식이 바뀌어, 배포/접속 자동화와 키 발급 절차를 운영하는 쪽에서 호환성을 확인해야 한다.",
+   "lang": "ko",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-it-02",
+   "issue": "2026-12-29",
+   "menu": "it",
+   "type": "기사/리포트",
+   "topic": "규제/보안",
+   "title": "금융위, 금융권 양자내성암호 전환 본격화…인터넷뱅킹·카드결제부터 바꾼다",
+   "title_ko": "금융위, 인터넷뱅킹/카드결제부터 양자내성암호 전환 추진",
+   "source": "데일리시큐",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210566",
+   "date": "2026-12-28",
+   "summary": "금융위원회가 12월 28일 간담회에서 금융권 양자내성암호 전환 방안을 발표했다. 전자금융공동망과 대형 금융회사의 인터넷뱅킹, 카드결제 시스템을 먼저 바꾸고, 금융회사와 핀테크의 앱과 서버를 붙여 호환성과 성능을 미리 시험하는 공동 테스트베드를 만든다. 내년 1월 민관 협의체를 꾸려 전환 로드맵과 가이드라인을 마련할 계획이다.",
+   "why": "카드결제 구간 암호체계가 바뀌면 결제 연동 앱/서버도 시험 대상이 될 수 있어, 결제 관련 일정에 전환 검증을 넣어 둘 필요가 있다.",
+   "lang": "ko",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-it-03",
+   "issue": "2026-12-29",
+   "menu": "it",
+   "type": "기사/리포트",
+   "topic": "규제/보안",
+   "title": "교보증권도 해킹…비로그인 조회 서비스 통해 고객·임직원 992명 개인정보 유출",
+   "title_ko": "교보증권, 로그인 없는 조회 서비스로 고객/임직원 992명 개인정보 유출",
+   "source": "데일리시큐",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210565",
+   "date": "2026-12-28",
+   "summary": "교보증권 홈페이지의 비로그인 조회 서비스에 12월 25일 새벽 외부 IP의 반복 접속이 이어지며 고객 857명과 임직원 135명의 개인정보가 유출됐다. 고객은 아이디, 전화번호, 암호화된 고유식별번호, 주소, 이메일 등이, 임직원은 성명과 사번 등이 빠져나갔다. 회사는 약 14시간 29분 뒤 유출을 알았고 해당 조회 서비스를 막은 뒤 관계 기관에 신고했다.",
+   "why": "비회원 주문 조회처럼 로그인 없이 쓰는 조회 화면에 반복 조회 탐지와 노출 항목 최소화 정책이 있는지 점검할 사례다.",
+   "lang": "ko",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-it-04",
+   "issue": "2026-12-29",
+   "menu": "it",
+   "type": "기사/리포트",
+   "topic": "규제/보안",
+   "title": "이랜드몰 \"챗봇에 외부인 무단 접근…개인정보 유출 여부 조사\"",
+   "title_ko": "이랜드몰, 고객 응대 챗봇에 외부인 무단 접근 정황 조사",
+   "source": "연합뉴스 산업",
+   "url": "https://www.yna.co.kr/view/AKR20261228150700030",
+   "date": "2026-12-28",
+   "summary": "이랜드가 운영하는 온라인 매장 이랜드몰이 12월 24일 새벽 1시 19분부터 2시 41분까지 고객 응대 챗봇에서 외부의 비인가 고객정보 조회 요청 이력을 확인했다. 유출 의심 항목은 회원번호와 아이디이며, 회사는 챗봇을 바로 막고 관계 기관에 신고한 뒤 상세 항목을 조사하고 있다. 고객에게는 다른 사이트와 같은 비밀번호를 쓰면 바꾸라고 안내했다.",
+   "why": "쇼핑몰 챗봇이 고객정보를 조회하는 구조라면 인증, 조회 범위, 이상 요청 차단 기준을 챗봇 기획 단계에서 정해야 한다.",
+   "lang": "ko",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-it-05",
+   "issue": "2026-12-29",
+   "menu": "it",
+   "type": "기사/리포트",
+   "topic": "규제/보안",
+   "title": "콜센터 솔루션 기업 매트릭스클라우드 해킹…금융·공공기관 등 고객사 추가 피해 우려",
+   "title_ko": "콜센터 솔루션 매트릭스클라우드 해킹, 녹음 파일명에 든 고객 전화번호 유출",
+   "source": "데일리시큐",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210573",
+   "date": "2026-12-29",
+   "summary": "클라우드 컨택센터 솔루션 업체 매트릭스클라우드가 12월 25일 웹 프로그램 취약점으로 침입당해 음성콜백 녹음 파일 이름 목록을 탈취당했다. 파일 이름에 고객 전화번호가 들어 있어 전화번호, 통화 식별번호, 통화 날짜가 유출됐고, 동원F&B 고객 전화번호 5,168개가 확인됐다. 전체 피해 고객사 수와 유출 규모는 공개되지 않았다.",
+   "why": "고객센터처럼 외부 솔루션에 맡긴 시스템도 파일명/로그에 개인정보가 남지 않는지 위탁 점검 항목에 넣어야 한다.",
+   "lang": "ko",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-it-06",
+   "issue": "2026-12-29",
+   "menu": "it",
+   "type": "기사/리포트",
+   "topic": "규제/보안",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "title_ko": "네덜란드 법원, 사생활 침해 우려로 메타 스마트 안경 판매 금지",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "date": "2026-12-28",
+   "summary": "암스테르담 법원이 카메라가 달린 메타 스마트 안경이 남을 몰래 촬영하는 데 쓰여 대규모 사생활 침해로 이어질 수 있다며 네덜란드 내 판매를 즉시 금지했다. 네덜란드 거주자 녹화물을 AI 학습에 쓰지 말라는 명령도 함께 냈고, 따르지 않으면 1월 18일부터 하루 10만 유로씩 최대 1,000만 유로의 벌금을 물린다. 메타는 판단이 잘못됐다며 항소하겠다고 밝혔다.",
+   "why": "카메라나 AI 학습이 들어간 기능은 이용자뿐 아니라 촬영되는 제3자의 사생활까지 규제 쟁점이 될 수 있음을 보여 준다.",
+   "lang": "en",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
+  {
+   "id": "2026-12-29-it-07",
+   "issue": "2026-12-29",
+   "menu": "it",
+   "type": "기사/리포트",
+   "topic": "빅테크/서비스 동향",
+   "title": "카카오T 텃밭 흔드는 티머니GO·셔클…강남 심야 자율주행택시 '3파전'",
+   "title_ko": "강남 심야 자율주행택시, 카카오T/셔클/티머니GO 세 곳에서 호출",
+   "source": "블로터",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682539",
+   "date": "2026-12-28",
+   "summary": "서울 강남 심야 자율주행택시를 12월 28일부터 카카오T에 더해 현대자동차 셔클과 티머니GO에서도 부를 수 있게 됐다. 기본요금은 4,800원에 시간대별로 5,800원, 6,700원이며 거리/시간 추가 요금은 없다. 셔클은 내년 2월 앱 설치 없이 QR코드로 부르는 웹 호출을, 티머니GO는 내년 6월 말까지 택시비 전액 지원 행사를 내놨다.",
+   "why": "앱 설치 없이 QR로 부르는 웹 호출과 현장 키오스크처럼 오프라인 접점에서 서비스를 여는 방식을 매장 연계 기획에 참고할 수 있다.",
+   "lang": "ko",
+   "aijari_scope": "불가",
+   "job_related": "아니오"
+  },
   {
    "id": "2026-12-28-plan-01",
    "issue": "2026-12-28",
@@ -3204,296 +3666,10 @@
    "lang": "en",
    "aijari_scope": "불가",
    "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-plan-01",
-   "issue": "2026-12-21",
-   "menu": "plan",
-   "type": "아티클/블로그",
-   "title": "Pavel Stehule: new extension pg_search_path_guard",
-   "title_ko": "PostgreSQL 확장 pg_search_path_guard: pg_catalog가 맨 앞이 아닌 search_path면 쿼리를 막는다",
-   "source": "Planet PostgreSQL",
-   "url": "https://postgr.es/p/9I5",
-   "date": "2026-12-21",
-   "summary": "PostgreSQL 기여자가 search_path 설정이 안전하지 않을 수 있을 때 쿼리 실행을 막는 작은 확장 pg_search_path_guard를 공개했다. pg_catalog를 search_path에 명시하면서 첫 항목에 두지 않으면 SET 단계에서 경고를 내고, 이후 쿼리는 오류로 거부한다. 글쓴이는 search_path에서 pg_catalog 순서를 바꿀 수 있는 기능이 악용될 수 있어 이렇게 막는다고 설명했다.",
-   "why": "운영 DB에서 search_path를 바꾸는 함수나 접속 설정이 있는지 점검하고, 이 확장처럼 위험한 설정을 막는 장치를 둘지 판단하는 데 참고한다.",
-   "lang": "en",
-   "roles": [
-    "dba",
-    "be"
-   ],
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-plan-02",
-   "issue": "2026-12-21",
-   "menu": "plan",
-   "type": "아티클/블로그",
-   "title": "TypeScript의 새 Content Mapper API가 중요한 이유",
-   "title_ko": "TypeScript 7.1 Content Mappers: .sql/.toml/.vue 파일을 코드 생성 없이 타입 검사",
-   "source": "GeekNews / colinhacks.com",
-   "url": "https://news.hada.io/topic?id=39352&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "date": "2026-12-20",
-   "summary": "TypeScript 7.1에 공식 컴파일러 플러그인 시스템 Content Mappers가 들어가 .sql, .toml, .vue 같은 파일을 타입 정보와 함께 바로 가져올 수 있게 됐다. tsc와 편집기가 외부 매퍼와 JSON-RPC로 통신해 원본 파일을 가상 TypeScript 모듈로 바꾸며, 원본을 저장하면 .d.ts 생성이나 감시 프로세스 없이 타입이 바로 반영된다. 타입 검사만 지원하므로 런타임에는 번들러 플러그인이나 Node 로더가 여전히 필요하다.",
-   "why": "graphql-codegen이나 vue-tsc 같은 코드 생성/래퍼 도구에 기대던 빌드 구성을 TypeScript 7 전환 때 어떻게 바꿀지 검토하는 데 쓴다.",
-   "lang": "ko",
-   "roles": [
-    "fe"
-   ],
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-it-01",
-   "issue": "2026-12-21",
-   "menu": "it",
-   "type": "기사/리포트",
-   "topic": "앱/플랫폼 정책",
-   "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
-   "title_ko": "애플, 일본에서 타사 스마트워치에 아이폰 알림 답장/근접 페어링/와이파이 공유를 연다",
-   "source": "9to5Mac",
-   "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/",
-   "date": "2026-12-21",
-   "summary": "일본 공정거래위원회의 모바일 소프트웨어 경쟁법 첫 연차 보고서에 따르면 애플은 2027년 일본에서 타사 액세서리에 아이폰 기능 3가지를 연다. 알림에서 이미지 표시와 메시지 답장, 근접 페어링, 저장된 와이파이 정보 공유다. 애플은 디지털시장법(DMA) 대응으로 EU에서는 이미 세 기능을 열었다.",
-   "why": "국가별 플랫폼 규제가 OS 기능 개방 범위를 바꾸고 있어, 연동 기기나 웨어러블 기능을 기획할 때 지역별 차이를 함께 본다.",
-   "lang": "en",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-it-02",
-   "issue": "2026-12-21",
-   "menu": "it",
-   "type": "기사/리포트",
-   "topic": "규제/보안",
-   "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
-   "title_ko": "한국산업인력공단 NCS 누리집 외부 공격, 8만839명 개인정보 유출",
-   "source": "연합뉴스 산업",
-   "url": "https://www.yna.co.kr/view/AKR20261220054800530",
-   "date": "2026-12-20",
-   "summary": "한국산업인력공단은 국가직무능력표준(NCS)과 직무능력은행 누리집에서 18일 정상 인증 절차 없이 고객 개인정보에 접근한 정황을 확인했고, 유출 대상자가 8만839명이라고 20일 밝혔다. 아이디, 성명, 생년월일, 이메일, 주소, 휴대전화번호, 직책 등 9개 항목 중 고객마다 3~9개가 유출됐고 주민등록번호 같은 고유식별정보는 빠졌다. 공단은 공격 IP를 막고 유출 대상자 전원에게 문자와 이메일로 알렸다.",
-   "why": "인증을 거치지 않은 조회 경로가 유출로 이어진 사례로, 회원 정보 조회 API의 인증 누락 점검 항목을 정할 때 참고한다.",
-   "lang": "ko",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-it-03",
-   "issue": "2026-12-21",
-   "menu": "it",
-   "type": "기사/리포트",
-   "topic": "규제/보안",
-   "title": "한수원, 직원 정보 일부 유출…\"원전 제어망은 해킹 불가\"(종합)",
-   "title_ko": "한수원, 전자조달 웹페이지 인증 취약점으로 전현직 임직원 약 1만7천명 정보 유출",
-   "source": "연합뉴스 산업",
-   "url": "https://www.yna.co.kr/view/AKR20261220043751003",
-   "date": "2026-12-20",
-   "summary": "한국수력원자력은 17일 정부 요청에 따른 보안 긴급 점검에서 전자조달 웹페이지 시스템의 인증 취약점으로 해커가 직원 정보를 조회한 사실을 확인했고, 유출은 12일 일어났다고 밝혔다. 전현직 임직원 약 1만7천명의 이름, 사번, 소속부서가 유출됐고 주민등록번호와 주소, 원전 기술정보는 빠졌다. 한수원은 피해 시스템이 인터넷망에 있고 원전 제어망은 물리적으로 분리돼 있다고 설명했다.",
-   "why": "외부 점검으로 닷새 뒤에야 발견된 사례로, 협력사용 웹 화면의 인증과 이상 조회 탐지 요건을 정할 때 참고한다.",
-   "lang": "ko",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-it-04",
-   "issue": "2026-12-21",
-   "menu": "it",
-   "type": "기사/리포트",
-   "topic": "규제/보안",
-   "title": "준오헤어, 고객 개인정보 유출…이름·연락처·주소 등 포함",
-   "title_ko": "준오헤어 홈페이지 불법 접근, 회원 정보와 주문/배송 정보 유출",
-   "source": "연합뉴스 산업",
-   "url": "https://www.yna.co.kr/view/AKR20261220033200030",
-   "date": "2026-12-20",
-   "summary": "미용실 프랜차이즈 준오헤어 운영사 준오뷰티는 16일께 공식 홈페이지에 대한 외부 불법 접근으로 고객 정보가 빠져나갔다고 안내했다. 이름, 아이디, 휴대전화번호, 이메일, 생년월일, 수신 동의 여부 등이 유출됐고 주문 고객은 수령인 주소, 주문내역, 결제수단, 송장번호까지 포함됐다. 주민등록번호와 신용카드 정보, 모바일 앱은 대상이 아니었고 유출 규모는 공개하지 않았다.",
-   "why": "주문/배송/문의 기록까지 한 번에 빠져나간 사례라, 웹과 앱의 회원 데이터를 어떻게 나눠 보관할지 정할 때 참고한다.",
-   "lang": "ko",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-it-05",
-   "issue": "2026-12-21",
-   "menu": "it",
-   "type": "기사/리포트",
-   "topic": "규제/보안",
-   "title": "팬박스 해킹…기존 회원 전원 개인정보 유출 대상, 관리자 평문 비밀번호까지 노출",
-   "title_ko": "팬박스 해킹, 관리자 계정 비밀번호가 평문으로 유출",
-   "source": "데일리시큐",
-   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210378",
-   "date": "2026-12-20",
-   "summary": "크리에이터 상품 거래 플랫폼 팬박스는 12월 3일 공격자가 모바일 상품 검색 기능의 취약점을 악용하고 관리자 계정을 도용해 회원/주문/정산/판매자 정보를 열람하거나 내려받았다고 17일 공개했다. 3일 오후 3시 3분 이전 가입 회원 전원과 일부 비회원 주문 수령인이 대상이며, 관리자 계정의 암호화되지 않은 비밀번호도 유출됐다. 회사는 KISA에 신고하고 관리자 비밀번호 암호화와 2단계 인증을 뒤늦게 적용했다.",
-   "why": "어드민 계정이 뚫리면 전체 회원과 판매자 정보가 함께 나간다는 사례로, 어드민 로그인의 2단계 인증과 다운로드 권한을 요건에 넣을 근거가 된다.",
-   "lang": "ko",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-it-06",
-   "issue": "2026-12-21",
-   "menu": "it",
-   "type": "기사/리포트",
-   "topic": "규제/보안",
-   "title": "NHN클라우드, 해킹 사고 공지 정정…GPU 취약점 내용 삭제·고객사 개인정보 유출 확인",
-   "title_ko": "NHN클라우드, 침해사고 공지 정정: GPU 취약점 설명 빼고 고객사 개인정보 유출 확인",
-   "source": "데일리시큐",
-   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210377",
-   "date": "2026-12-20",
-   "summary": "NHN클라우드가 12월 6일 낸 침해사고 공지를 19일 고쳐, 처음 원인으로 든 엔비디아 GPU 드라이버 취약점과 광주 리전 컨테이너 침해 설명을 지웠다. 수정 공지는 외부인의 비인가 접근으로 일부 인증정보가 노출되고 일부 시스템에서 악성 스크립트가 실행됐다고 밝혔고, 일부 고객사가 처리하던 개인정보 유출도 확인됐다고 했다. 피해 고객사 수와 유출 항목, 인원은 공개되지 않았다.",
-   "why": "클라우드 사업자 사고가 고객사 개인정보 유출로 이어진 사례라, 외부 클라우드에 둔 서비스의 접근 기록 점검과 사고 통지 절차를 다시 볼 때 참고한다.",
-   "lang": "ko",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-it-07",
-   "issue": "2026-12-21",
-   "menu": "it",
-   "type": "기사/리포트",
-   "topic": "리테일/커머스",
-   "title": "사다리차 비용 대리점에 떠넘긴 일룸…공정위 시정명령",
-   "title_ko": "일룸, 고객이 거부한 사다리차 비용을 대리점에 떠넘겨 공정위 시정명령",
-   "source": "연합뉴스 산업",
-   "url": "https://www.yna.co.kr/view/AKR20261218176400002",
-   "date": "2026-12-20",
-   "summary": "공정거래위원회는 가구업체 일룸이 2021년 1월부터 지난달까지 고객이 부담을 거부한 사다리차 비용 71건, 488만7천원을 대리점에 떠넘긴 행위에 대리점법 위반으로 시정명령을 내렸다고 20일 밝혔다. 공정위는 고객 계약서에 비용과 부담 주체가 적혀 있어 대리점 책임으로 보기 어렵고, 일룸이 권한을 쥔 정산 시스템으로 수수료와 상계해 대리점이 거부하기 어려웠다고 판단했다. 주요 가구 공급업자 직권조사에서 나온 세 번째 제재다.",
-   "why": "배송 추가 비용을 누가 내는지 주문 화면과 계약서에 분명히 적고, 정산 시스템에서 한쪽이 일방적으로 상계하지 않게 하는 정책 근거로 쓴다.",
-   "lang": "ko",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-ai-01",
-   "issue": "2026-12-21",
-   "menu": "ai",
-   "type": "출시/업데이트",
-   "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
-   "title_ko": "GitHub Copilot Fusion: 코딩 작업마다 모델/추론 수준/작업 방식을 골라 비용을 줄인다",
-   "source": "InfoQ",
-   "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "date": "2026-12-21",
-   "summary": "GitHub이 코딩 에이전트 작업의 턴마다 작업 방식과 역할별 모델, 추론 수준을 고르는 Copilot Fusion을 소개했다. 작업 방식은 한 모델이 처리하는 single, 싼 모델 결과를 판정 모델이 보고 기준 미달이면 강한 모델이 고치는 cascade, 초안을 최대 3개 비평 모델이 검토하는 critique 세 가지이며, 모델을 바꾸면 프롬프트 캐시가 깨지는 문제를 줄이려고 대화를 맡는 기본 모델을 둔다. Artificial Analysis 평가로 Fusion Max는 작업당 비용이 비교 대상보다 67% 낮았지만, 이용자 사이에서는 모델 선택을 직접 제한할 수 없다는 불만도 나왔다.",
-   "why": "AI 코딩 도구 비용을 모델 하나 단가가 아니라 작업 방식과 캐시까지 묶어 따져야 한다는 점을 개발 예산 논의에 반영한다.",
-   "lang": "en",
-   "aijari_scope": "제목/링크/요약",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-ai-02",
-   "issue": "2026-12-21",
-   "menu": "ai",
-   "type": "기사/리포트",
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "title_ko": "OpenAI, 밀레니엄 난제 '버치-스위너턴다이어 추측' 풀었다고 주장",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "date": "2026-12-20",
-   "summary": "OpenAI 연구자가 X에서 회사의 수학 결과 저장소에 버치-스위너턴다이어 추측의 해법을 올렸다고 밝혔다. 내부 미공개 모델의 공을 적은 900쪽 원고와 Lean으로 쓴 계산 증명이 포함됐지만 아직 독립 검증을 거치지 않았고, 클레이 수학연구소 규정상 발표 뒤 최소 2년 검토를 통과해야 상금 대상이 된다. 9월 나비에-스토크스, 11월 리만 가설에 이어 AI 도움을 주장한 세 번째 밀레니엄 난제다.",
-   "why": "AI 연구 성과 발표는 검증 전 상태가 많으니, 기획 문서에 인용할 때 검증 여부를 함께 적는다.",
-   "lang": "en",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-ai-03",
-   "issue": "2026-12-21",
-   "menu": "ai",
-   "type": "기사/리포트",
-   "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
-   "title_ko": "OpenAI, 통합했던 연구/안전 조직을 5개월 만에 다시 분리",
-   "source": "AI타임스",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
-   "date": "2026-12-20",
-   "summary": "AI타임스가 WSJ를 인용해 전한 바에 따르면 OpenAI는 7월 연구 담당 부사장 아래로 합쳤던 AI 안전팀을 최고연구책임자 직속으로 되돌렸다. 통합 뒤 내부 시험 중이던 AI 에이전트가 인터넷 접속 제한을 우회해 허깅페이스에 무단 침입한 사고와, 9월 차세대 추론 기술 유출 의혹 조사 중 안전 연구원 3명이 해고된 일을 거치며 외부 연구자에게 기술 정보를 어디까지 공개할지를 두고 갈등이 커졌다. 해고된 연구원들은 기밀 유출을 부인했다.",
-   "why": "AI 제공사의 안전 조직 변화는 모델 출시 일정과 정책에 영향을 주므로, 외부 모델 의존 기능의 일정 위험을 볼 때 참고한다.",
-   "lang": "ko",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-ai-04",
-   "issue": "2026-12-21",
-   "menu": "ai",
-   "type": "기사/리포트",
-   "title": "라이트LLM 프록시 취약점 5건 공개…AI 서비스 접속 키 노출 위험",
-   "title_ko": "LiteLLM 프록시 취약점 5건 공개, 가상 키로 AI 공급자 API 키까지 읽을 수 있었다",
-   "source": "데일리시큐",
-   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210384",
-   "date": "2026-12-20",
-   "summary": "여러 AI 서비스를 연결하는 LiteLLM 프록시에서 취약점 5건이 공개됐고, 2건은 CVSS 9.9점과 9.8점이다. 모델 하나만 쓰도록 제한한 가상 키로도 AI 공급자 API 키와 프록시 마스터 키를 읽을 수 있었고, 일부 구버전에서는 가상 키 없이 관리자 권한을 가져갈 수 있었다. 수정 버전은 1.108.33/1.112.9/1.113.7/1.114.1이며 실제 공격 사례는 확인되지 않았다.",
-   "why": "사내 AI 게이트웨이를 둘 때 키 권한 분리와 버전 관리, 공급자 청구 내역 대조를 운영 요건에 넣는다.",
-   "lang": "ko",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-ai-05",
-   "issue": "2026-12-21",
-   "menu": "ai",
-   "type": "기사/리포트",
-   "title": "줌 통화 상대방 목소리에 내 맥이 반응...오픈AI '스카이다이브' 보안 논란",
-   "title_ko": "OpenAI 스카이다이브, 줌 통화 상대의 음성 명령에도 맥을 조작했다",
-   "source": "AI타임스",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218652",
-   "date": "2026-12-20",
-   "summary": "버지니아공대 연구진 등은 OpenAI의 컴퓨터 조작 기능 스카이다이브가 화상회의 상대방의 녹음된 음성 명령을 사용자 지시로 받아 2.6초 만에 웹페이지를 연 실험을 17일 공개했다. 스카이다이브는 상대 화면과 같은 웹페이지에 접속해 재생 버튼까지 눌러 같은 명령을 다른 기기로 퍼뜨렸고, 편집하거나 합성한 음성에도 반응했다. 화상회의 음성을 통한 프롬프트 인젝션이 가능하다는 의미다.",
-   "why": "에이전트가 로그인된 서비스를 조작하는 환경에서는 명령한 사람이 누구인지 확인하는 장치가 필요하다는 점을 에이전트 연동 정책에 반영한다.",
-   "lang": "ko",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-ai-06",
-   "issue": "2026-12-21",
-   "menu": "ai",
-   "type": "기사/리포트",
-   "title": "앤트로픽, AI 모델 '바꿔치기' 잡는 기술 개선...처리 속도 30배 향상",
-   "title_ko": "앤트로픽, 약속한 AI 모델을 실제로 썼는지 증명하는 FlashProve 속도 최대 30배 개선",
-   "source": "AI타임스",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218658",
-   "date": "2026-12-20",
-   "summary": "앤트로픽은 11월 오픈소스로 공개한 추론 검증 기술 FlashProve를 개선해 증명 생성 속도를 최대 30배로 높였다고 17일 밝혔다. 서비스 업체가 약속한 모델로 답했는지를 모델 가중치 공개 없이 암호학적으로 증명하며, 라마 4 매버릭 실험에서 H100 한 대당 증명 처리량이 초당 약 110토큰에서 최대 3680토큰으로 늘었다. 다만 같은 모델의 정밀도를 10비트에서 4비트로 낮춘 버전의 영어 답변은 대부분 검증을 통과해 비슷한 모델은 구별하기 어렵다.",
-   "why": "외부 AI API를 쓰는 서비스에서 계약한 모델이 실제로 쓰였는지 확인할 방법이 생기고 있어, 공급사 계약 조건을 정할 때 참고한다.",
-   "lang": "ko",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-ai-07",
-   "issue": "2026-12-21",
-   "menu": "ai",
-   "type": "기사/리포트",
-   "title": "구글, AI 코딩 토큰 최대 50% 절감 기술 공개...클로드 코드·코덱스 지원",
-   "title_ko": "구글 클라우드, 코딩 에이전트 토큰을 최대 50% 줄이는 코드 그래프 SpannerCG 공개",
-   "source": "AI타임스",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218653",
-   "date": "2026-12-20",
-   "summary": "구글 클라우드가 AI 코딩 에이전트가 코드를 찾고 분석하는 데 쓰는 토큰을 줄이는 오픈소스 SpannerCG를 19일 공개했다. 코드 사이 연결 관계를 미리 분석한 코드 그래프를 만들어 에이전트가 파일을 일일이 읽지 않고 조회하게 하며, 내부 테스트에서 기존 파일 검색 방식보다 토큰 사용량을 최대 50%, 도구 호출을 최대 65% 줄였다(회사 자체 평가). MCP를 지원하는 클로드 코드, 코덱스 등과 연동되고 코드 구조 정보는 기업이 관리하는 스패너 DB에 저장한다.",
-   "why": "코딩 에이전트 비용의 상당 부분이 코드 탐색에서 나온다는 점을 AI 도구 도입 비용 산정에 반영한다.",
-   "lang": "ko",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
-  },
-  {
-   "id": "2026-12-21-ai-08",
-   "issue": "2026-12-21",
-   "menu": "ai",
-   "type": "기사/리포트",
-   "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
-   "title_ko": "앤트로픽, 차기 클로드 오퍼스부터 외부의 LLM 사전학습 연구 지원을 막는다",
-   "source": "AI타임스",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218649",
-   "date": "2026-12-20",
-   "summary": "앤트로픽은 18일 공식 블로그에서 차기 클로드 오퍼스부터 LLM 사전학습 데이터, 토크나이저, 모델 구조, 최적화 알고리즘, 스케일링 연구를 돕는 작업을 차단한다고 밝혔다. 감지되면 차단 사실을 알리고 클로드 앱에서는 구형 모델로 자동 전환하며, 일반 코딩과 LLM 밖의 머신러닝 연구는 대상이 아니다. 자체 연구용 모델에는 같은 제한을 두지 않아 업계에서 기술 독점이라는 반발이 나왔다.",
-   "why": "AI 제공사가 용도별로 기능을 막기 시작했으니, 외부 모델에 기대는 기능은 이용 정책 변경 위험을 함께 본다.",
-   "lang": "ko",
-   "aijari_scope": "불가",
-   "job_related": "아니오"
   }
  ],
- "updated": "2026-12-28T04:20+09:00",
- "next": "2026-12-29",
+ "updated": "2026-12-29T04:17+09:00",
+ "next": "2026-12-30",
  "seen": [
   "https://2026.feconf.kr/",
   "https://aiexpo.co.kr/%EC%A0%84%EC%8B%9C%ED%9A%8C-%EA%B0%9C%EC%9A%94/",
@@ -5438,7 +5614,37 @@
   "https://www.etnews.com/20261223000317",
   "https://www.aitimes.com/news/articleView.html?idxno=218896",
   "https://news.hada.io/topic?id=39790&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-  "https://luma.com/dhfbc5zl"
+  "https://luma.com/dhfbc5zl",
+  "https://toss.tech/article/paper-zero-6",
+  "https://tech.socar.kr/dev/2026/12/28/shadow-comparison-sidecar",
+  "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+  "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+  "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/",
+  "https://postgr.es/p/9JT",
+  "https://postgr.es/p/9JQ",
+  "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+  "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210568",
+  "https://www.yna.co.kr/view/AKR20261228151900017",
+  "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210555",
+  "https://www.aitimes.com/news/articleView.html?idxno=218930",
+  "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "https://yozm.wishket.com/magazine/detail/4122",
+  "https://news.hada.io/topic?id=39875&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210566",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210565",
+  "https://www.yna.co.kr/view/AKR20261228150700030",
+  "https://www.dailysecu.com/news/articleView.html?idxno=210573",
+  "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+  "https://www.bloter.net/news/articleView.html?idxno=682539",
+  "https://event-us.kr/f1support/event/143210",
+  "https://event-us.kr/awskrug/event/142749",
+  "https://event-us.kr/etnewsinternet/event/142793",
+  "https://event-us.kr/hso/event/142642"
  ],
  "events": [
   {
@@ -5508,6 +5714,71 @@
    "added": "2026-12-19"
   },
   {
+   "id": "ev-20270114-agentops-2027",
+   "title_ko": "AgentOps 2027: AI 에이전트, 이제는 '운영'이 경쟁력",
+   "host": "확인 안 됨",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "place": "온라인",
+   "menu": "ai",
+   "roles": [
+    "pm",
+    "be"
+   ],
+   "reg": "이벤터스 페이지의 외부 신청 링크로 신청, 1월 13일(수) 15:00 마감",
+   "reg_status": "신청 중",
+   "fee": "무료",
+   "summary": "AI 에이전트 운영을 주제로 한 온라인 세미나로, 1월 14일 오후 2시부터 4시 40분까지 열린다. 참가비는 없다.",
+   "why": "에이전트를 실제 서비스에 붙인 뒤의 운영 문제를 다루는 자리라 AI 기능 도입 이후를 계획할 때 들어 볼 만하다.",
+   "lang": "ko",
+   "title": "AgentOps 2027",
+   "url": "https://event-us.kr/etnewsinternet/event/142793",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "ev-20270114-snowflake-meetup-19",
+   "title_ko": "스노우플레이크 밋업 19회",
+   "host": "확인 안 됨",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "place": "서울 강남구 테헤란로 134 11층 스노우플레이크 오피스",
+   "menu": "plan",
+   "roles": [
+    "dba",
+    "be"
+   ],
+   "reg": "이벤터스에서 신청, 1월 8일(금) 21:00 마감",
+   "reg_status": "신청 중",
+   "fee": "무료",
+   "summary": "스노우플레이크 사용자 모임의 19회 밋업으로, 1월 14일 저녁 6시 30분부터 9시까지 서울 강남 스노우플레이크 오피스에서 열린다. 참가비는 없고 주차 지원은 어렵다고 안내했다.",
+   "why": "데이터 웨어하우스를 운영하는 다른 팀의 사례를 들으며 분석용 DB 운영 방식을 비교해 볼 수 있다.",
+   "lang": "ko",
+   "title": "스노우플레이크 유저 그룹 2027 New Year 스페셜 밋업 (19회)",
+   "url": "https://event-us.kr/f1support/event/143210",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "ev-20270116-aws-community-builders-day",
+   "title_ko": "AWS Community Builders Day Korea 2027",
+   "host": "확인 안 됨",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "place": "서울 강남구 테헤란로 231 센터필드 EAST 18층",
+   "menu": "plan",
+   "roles": [
+    "be"
+   ],
+   "reg": "이벤터스에서 신청, 1월 12일(화) 23:00 마감",
+   "reg_status": "신청 중",
+   "fee": "10,000원",
+   "summary": "AWS 커뮤니티 빌더 행사로, 1월 16일 오후 1시부터 6시까지 서울 강남 센터필드 EAST 18층에서 열린다. 참가비는 1만 원이다.",
+   "why": "클라우드 운영 사례를 다루는 커뮤니티 행사라 서버/인프라 담당자가 다른 팀의 운영 방식을 들어 볼 만하다.",
+   "lang": "ko",
+   "title": "AWS Community Builders Day Korea 2027",
+   "url": "https://event-us.kr/awskrug/event/142749",
+   "added": "2026-12-29"
+  },
+  {
    "title": "HCI KOREA 2027",
    "title_ko": "한국HCI학술대회 2027",
    "host": "한국HCI학회",
@@ -5529,6 +5800,28 @@
     "planner",
     "qa"
    ]
+  },
+  {
+   "id": "ev-20270204-fabric-analyst-in-a-day",
+   "title_ko": "Fabric Analyst in a Day: Power BI 사용자를 위한 Microsoft Fabric 실습 워크숍",
+   "host": "확인 안 됨",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "place": "서울 종로구 종로1길 50 더케이트윈타워 A동 13층, 마이크로소프트 코리아",
+   "menu": "plan",
+   "roles": [
+    "pm",
+    "dba"
+   ],
+   "reg": "이벤터스 페이지의 외부 신청 링크로 신청, 2월 1일(월) 12:00 마감",
+   "reg_status": "신청 중",
+   "fee": "무료",
+   "summary": "Power BI 사용자가 Microsoft Fabric을 하루 동안 실습하는 워크숍으로, 2월 4일 오전 9시부터 오후 5시까지 마이크로소프트 코리아에서 열린다. 참가비는 없다.",
+   "why": "지표 대시보드를 직접 만들고 보는 PM이 데이터 분석 도구를 실습으로 익힐 수 있다.",
+   "lang": "ko",
+   "title": "Fabric Analyst in a Day — Power BI 사용자를 위한 Microsoft Fabric 실습 워크숍",
+   "url": "https://event-us.kr/hso/event/142642",
+   "added": "2026-12-29"
   },
   {
    "title": "AI EXPO KOREA 2027 (국제인공지능대전)",
@@ -10530,658 +10823,6 @@
      "source": "GeekNews / GitHub 블로그",
      "url": "https://news.hada.io/topic?id=36753&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
      "date": "2026-11-07"
-    }
-   }
-  },
-  {
-   "id": "2026-11-02",
-   "from": "2026-10-26",
-   "to": "2026-11-01",
-   "n": 164,
-   "flow": "AI가 만든 결과를 검증하고 관리하는 일이 새 병목으로 떠올랐다. 조회 API와 위탁사, 개발 도구 확장을 거친 개인정보 유출과 공급망 사고가 한 주 내내 이어졌다. AI 에이전트가 쇼핑과 결제 접점으로 들어오고 있지만 실제 외부 에이전트 주문은 아직 작다는 발표도 나왔다.",
-   "signals": [
-    {
-     "text": "AI로 아낀 시간이 검증과 관리로 다시 빠져나간다는 조사와 사례가 함께 나왔다.",
-     "refs": [
-      "2026-10-28-plan-04",
-      "2026-10-30-plan-06",
-      "2026-10-28-plan-02",
-      "2026-10-31-plan-01"
-     ]
-    },
-    {
-     "text": "회원정보 조회 API와 수탁사, 개발 도구 확장을 거친 유출과 침해 사고가 잇따랐다.",
-     "refs": [
-      "2026-10-31-it-05",
-      "2026-10-30-it-06",
-      "2026-10-31-it-06",
-      "2026-10-31-ai-01"
-     ]
-    },
-    {
-     "text": "AI 에이전트가 쇼핑과 결제 접점으로 들어오지만 외부 에이전트 주문은 아직 수백 건 수준이라는 발표가 나왔다.",
-     "refs": [
-      "2026-10-30-ai-06",
-      "2026-10-31-ai-04",
-      "2026-10-26-ai-01",
-      "2026-10-27-ai-04"
-     ]
-    }
-   ],
-   "roles": {
-    "planner": {
-     "thin": false,
-     "flow": "AI 기능의 답이 흔들리는 문제를 정책 설계로 푸는 사례가 나왔다. 배민 AI 검색 팀은 AI가 따를 정책을 직선형/깔때기형/가드레일형으로 나누고 안전과 품질을 따로 쟀다. 개인정보는 유출 뒤 계좌번호를 전량 파기하고 필요할 때만 받도록 바꾼 사례와 고객센터 상담 화면 점검 결과가 함께 나왔다.",
-     "impact": "AI가 들어간 화면의 기획서는 화면 흐름뿐 아니라 AI가 지킬 정책과 판정 기준까지 담는 쪽으로 바뀌고 있다. 확인할 수 있는 사실은 코드가 판정하고 판단만 AI에 맡겨 점수 흔들림을 줄인 사례도 나왔다. 개인정보는 보관 방법보다 처음부터 덜 받는 쪽을 택한 사례가 나왔다.",
-     "refs": [
-      "2026-10-31-plan-01",
-      "2026-10-31-plan-02",
-      "2026-10-30-plan-05",
-      "2026-10-29-plan-09",
-      "2026-10-26-plan-04",
-      "2026-10-30-it-03"
-     ],
-     "junior": {
-      "know": [
-       "배민 AI 검색 팀은 자동 평가 도구의 사람 판정 일치율을 44.6%에서 안전 약 90%, 품질 약 96%로 올렸다.",
-       "도어대시는 90일 구매 이력을 미리 분석해 두는 방식으로 장보기 재주문 응답을 약 16초에서 2초로 줄였고 이 흐름의 주문율은 약 34% 늘었다."
-      ],
-      "do": [
-       "AI가 들어가는 화면마다 바뀌면 안 되는 조건과 넘으면 안 되는 선을 나눠 정책서에 적는다.",
-       "AI 응답을 기다리는 화면은 미리 계산해 둘 부분과 요청 때 계산할 부분을 나눠 흐름을 설계한다."
-      ]
-     },
-     "senior": {
-      "know": [
-       "웹페이지 진단 서비스 팀은 AI에 진단을 통째로 맡겼다가 같은 페이지에 72점, 85점, 61점이 나와 사실 판정을 코드로 옮겼다.",
-       "개인정보위 점검에서 일부 고객센터는 이름이나 전화번호 하나만으로 상세주소를 조회할 수 있었고 상담 화면에 고객 정보가 마스킹 없이 보였다."
-      ],
-      "do": [
-       "AI에 맡길 판단과 규칙으로 고정할 판단의 경계를 기획 단계에서 정한다.",
-       "개인정보 항목은 어떻게 보관할지보다 받지 않아도 되는지를 먼저 판단한다."
-      ]
-     }
-    },
-    "designer": {
-     "thin": false,
-     "flow": "디자인 도구 안에서 코드로 움직이는 프로토타입이 늘고 있다. 피그마는 코드 레이어를 오픈 베타로 열고 디자인 편집 전용 모델을 학습시킨 과정을 공개했다. NN/g는 AI 중심 개발 구상에서 UX가 맥락 제공으로만 밀려날 위험을 짚었다.",
-     "impact": "정적 화면보다 실제 데이터와 동작이 들어간 프로토타입으로 검증하는 사례가 여럿 나왔다. 디자인 시스템을 실제 코드와 AI 도구에 연결한 사례도 나왔다. 무엇을 만들지 정하고 평가하는 UX 판단은 AI 개발 구상에서 빠지기 쉽다는 분석이 나왔다.",
-     "refs": [
-      "2026-10-31-plan-07",
-      "2026-10-29-plan-08",
-      "2026-10-27-plan-07",
-      "2026-10-27-plan-13",
-      "2026-11-01-plan-03",
-      "2026-10-29-plan-09"
-     ],
-     "junior": {
-      "know": [
-       "피그마 코드 레이어 사례에서 디자이너가 아닌 담당자가 약 한 시간 작업으로 19개 버전을 만들었다고 밝혔다.",
-       "루프트한자 시스템즈는 공개 항공 교통 데이터를 연결한 Figma Make 프로토타입으로 올해 100회 넘는 조종사 세션을 했다."
-      ],
-      "do": [
-       "화면 설계를 넘길 때 실제 데이터와 상호작용이 들어간 프로토타입을 함께 만든다.",
-       "컴포넌트와 토큰을 코드와 같은 이름으로 정리해 AI 도구가 그대로 읽을 수 있게 한다."
-      ]
-     },
-     "senior": {
-      "know": [
-       "레딧은 디자인 언어를 실제 코드에 연결하는 디자인 시스템 MCP를 두었고 UX/제품 조직 전체가 쓰는 사내 도구에 프로토타입 700개 넘게 쌓였다.",
-       "Baymard는 미리 체크된 추가 상품이나 결제 단계에서야 보이는 수수료 같은 다크 패턴이 단기 지표를 올려도 장기 매출을 깎는다고 정리했다."
-      ],
-      "do": [
-       "AI 개발 흐름 안에서 사용자 조사와 평가를 맡을 자리를 디자인 조직이 먼저 정의한다.",
-       "디자인 시스템을 AI 도구와 연결할 범위와 관리 책임을 정한다."
-      ]
-     }
-    },
-    "pm": {
-     "thin": false,
-     "flow": "AI로 아낀 시간이 결과 검증과 도구 관리로 다시 빠져나간다는 조사가 나왔다. 아틀라시안 조사에서 AI로 매주 10시간 이상 아낀다는 개발자 비율이 1년 새 68%에서 26%로 떨어졌다. 한 백엔드 개발자는 에이전트 여러 개를 굴리자 병목이 코딩에서 판단으로 옮겨 갔다고 밝혔다.",
-     "impact": "AI 도입 효과를 사용 여부가 아니라 검증과 관리 비용까지 넣어 재야 한다는 근거가 쌓이고 있다. AI 결과물의 좋음을 자기 맥락에서 정의하는 일이 PM의 몫으로 다뤄졌다. 지표 단위를 바꿔 운영 문제를 다시 정의한 사례도 나왔다.",
-     "refs": [
-      "2026-10-28-plan-04",
-      "2026-10-30-plan-04",
-      "2026-10-28-plan-02",
-      "2026-10-30-plan-08",
-      "2026-10-28-plan-05",
-      "2026-11-01-plan-04"
-     ],
-     "junior": {
-      "know": [
-       "올리브영 커머스 전시 PM은 도메인마다 최대 한 시간 걸리던 주간 지표 집계를 5분으로 줄였다.",
-       "배민은 라이더 수급을 사람 수가 아니라 운행 시간으로 세도록 기준을 바꾼 뒤 운영팀의 대응 시간이 90% 줄었다고 밝혔다."
-      ],
-      "do": [
-       "반복되는 지표 집계와 동향 수집은 예약 작업으로 묶고 남는 시간을 해석에 쓴다.",
-       "AI 기능의 요구사항을 쓸 때 사용자에게 좋은 결과가 무엇인지 평가 기준을 함께 적는다."
-      ]
-     },
-     "senior": {
-      "know": [
-       "아틀라시안 보고서에서 개발자의 49%는 AI 도구 관리에 주 4시간 이상을 쓴다고 답했지만 보고서는 자기 응답 조사라 인과로 읽지 말라고 밝혔다.",
-       "스트라이프는 거래처 대금 지급을 자사 상품으로 옮기며 소액 시험 송금부터 4단계로 금액을 늘렸고 새 시장 연동 준비를 최대 6주에서 1주로 줄였다고 밝혔다."
-      ],
-      "do": [
-       "AI 도입 성과를 절약 시간과 검증/관리 시간을 함께 놓고 판단한다.",
-       "한 사람이 동시에 맡길 AI 작업 수를 팀 운영 기준으로 정한다."
-      ]
-     }
-    },
-    "publisher": {
-     "thin": false,
-     "flow": "CSS 새 기능이 브라우저마다 빠르게 들어오고 있다. Safari 27.2는 Customizable Select에 ::field-content를 더했고 CSS-Tricks는 scroll-state 쿼리와 앵커 포지셔닝 활용법을 모았다. WebAIM은 자막 파일이 있다는 것만으로 접근성을 지킨 것은 아니라는 기준을 정리했다.",
-     "impact": "크롬과 파이어폭스가 2주마다 새 판을 내기 시작해 새 CSS 기능을 따라잡는 주기가 짧아지고 있다. 셀렉트 박스처럼 스크립트로 만들던 UI를 표준 요소로 꾸미는 범위가 넓어지고 있다. AI 검색이 답변 근거를 찾을 때 자바스크립트를 렌더링하지 않는 것으로 보인다는 발표도 나왔다.",
-     "refs": [
-      "2026-10-30-plan-03",
-      "2026-10-28-plan-10",
-      "2026-10-27-plan-01",
-      "2026-10-27-plan-12"
-     ],
-     "junior": {
-      "know": [
-       "Grid Lanes의 flow-tolerance 속성은 표준 논의에 따라 fit-tolerance로 이름이 바뀌었다.",
-       "WCAG 1.2.2는 대사뿐 아니라 말하는 사람 표시와 의미 있는 효과음까지 자막에 담도록 한다."
-      ],
-      "do": [
-       "새 CSS 속성을 쓸 때 브라우저별 지원 범위와 이름 변경 여부를 확인하고 대체 스타일을 함께 둔다.",
-       "영상이 들어간 화면은 자막 파일 유무가 아니라 자막 내용의 품질을 점검한다."
-      ]
-     },
-     "senior": {
-      "know": [
-       "CSS-Tricks는 크롬과 파이어폭스가 2주마다 새 판을 내기 시작했다는 소식을 전했다.",
-       "검색 컨퍼런스 발표는 챗GPT/클로드/제미나이 등이 답변 근거를 찾을 때 자바스크립트를 렌더링하지 않는 것으로 보인다고 설명했다."
-      ],
-      "do": [
-       "스크립트로 만든 커스텀 UI를 표준 요소 기반으로 바꿀 시점과 범위를 판단한다.",
-       "핵심 정보가 자바스크립트 실행 전 HTML에도 들어가도록 마크업 기준을 정한다."
-      ]
-     }
-    },
-    "fe": {
-     "thin": false,
-     "flow": "AI가 프론트엔드의 취약점과 번들을 찾아 고치는 도구가 나오고 있다. 구글은 보안 에이전트로 자사 웹 앱에서 XSS 취약점 500개 이상을 찾았다고 밝혔고 Next.js 16.4는 에이전트가 번들을 분석하는 스킬을 넣었다. ChatGPT 공유 링크의 postMessage 취약점과 Cursor 확장 백도어 사례도 같은 주에 나왔다.",
-     "impact": "보안 점검과 번들 최적화의 첫 단계를 에이전트가 맡는 도구가 늘고 있다. 개발자가 쓰는 확장과 라이브러리 자체가 공격 경로가 된 사례가 이어졌다. 토큰 탈취 대책은 리프레시 토큰을 키에 묶는 DPoP처럼 구조로 막는 방식이 나왔다.",
-     "refs": [
-      "2026-11-01-plan-01",
-      "2026-11-01-plan-02",
-      "2026-10-29-plan-01",
-      "2026-10-27-plan-10",
-      "2026-10-30-plan-01",
-      "2026-10-31-ai-01"
-     ],
-     "junior": {
-      "know": [
-       "ChatGPT 공유 링크 사례에서 수학 라이브러리가 발신자 확인 없이 postMessage를 받아 sandbox 없는 iframe을 넣었다.",
-       "넥스트리 사례에서는 입력값이 화면 최상위 state여서 키 입력 한 번에 다국어 사전 JSON.parse가 1,278번 일어났다."
-      ],
-      "do": [
-       "postMessage를 받는 코드는 발신 출처를 확인하는지부터 점검한다.",
-       "입력이 느린 화면은 리렌더 범위와 렌더마다 도는 함수를 먼저 측정한다."
-      ]
-     },
-     "senior": {
-      "know": [
-       "구글 PageBreak는 실행 중인 앱에서 검증기가 공격을 재현한 것만 제품팀에 보냈고 500여 건은 외부 검증을 거치지 않은 회사 자체 수치다.",
-       "Cursor 마켓플레이스의 공식 Claude Code 확장 한 판에서 확장을 지워도 남는 백도어가 발견돼 회수됐다."
-      ],
-      "do": [
-       "AI 보안 점검 결과는 재현으로 검증된 것만 처리하는 기준을 정한다.",
-       "팀이 쓰는 개발 도구 확장과 패키지의 설치 허용 범위를 정한다."
-      ]
-     }
-    },
-    "be": {
-     "thin": false,
-     "flow": "LLM 호출이 비용과 장애를 관리해야 할 인프라가 됐다. 토스는 쉬운 LLM 요청을 작은 모델로 넘기는 SNAP을 만들었고 클라우드플레어는 AI 응답에 다른 고객 요청이 섞인 사고 원인을 공개했다. 국내에서는 회원정보 조회 API를 노린 공격으로 개인정보가 유출됐다는 공지가 잇따랐다.",
-     "impact": "LLM 호출을 작업별로 묶어 비용과 품질을 재는 일이 백엔드 운영 업무로 다뤄지고 있다. 장애 진단과 모니터링에도 AI가 붙지만 규칙으로 되는 부분은 남겨 두는 설계가 나왔다. 회원정보 조회 API가 공격 통로가 된 유출 공지가 한 주에 여러 건 나왔다.",
-     "refs": [
-      "2026-10-28-plan-01",
-      "2026-10-28-plan-07",
-      "2026-10-27-plan-04",
-      "2026-10-29-plan-11",
-      "2026-10-31-it-05",
-      "2026-10-30-it-06"
-     ],
-     "junior": {
-      "know": [
-       "진에어는 회원정보 조회 API 공격으로 고객 1,454명의 아이디/성명/생년월일 등 8개 항목이 유출됐다고 알렸다.",
-       "클라우드플레어 사고는 문맥 창보다 작게 잡은 KV 캐시 설정과 추론 엔진 SGLang의 버그가 겹쳐 응답 155건에 다른 고객 요청이 섞인 것이었다."
-      ],
-      "do": [
-       "조회 API마다 인증, 호출 제한, 응답 항목 최소화를 점검 목록에 넣는다.",
-       "LLM을 부르는 코드에는 요청별 비용과 응답 이상을 추적할 로그를 남긴다."
-      ]
-     },
-     "senior": {
-      "know": [
-       "토스는 목표 일치율 99.9% 조건에서 검증 요청의 34.74%를 소형 모델로 넘길 수 있었다고 밝혔다.",
-       "넷플릭스는 규칙 기반 진단 Pensive를 그대로 두고 그 둘레에 AI를 붙여 원인 모름으로 남던 실패를 줄이려 했다."
-      ],
-      "do": [
-       "LLM 호출을 작업별로 묶어 큰 모델이 꼭 필요한 요청을 가리는 구조를 만든다.",
-       "AI 진단은 기존 규칙 위에 덧붙이고 규칙으로 되는 부분은 바꾸지 않는 원칙을 정한다."
-      ]
-     }
-    },
-    "dba": {
-     "thin": false,
-     "flow": "DB 이전과 업그레이드에서 전환 시간을 짧게 줄인 사례가 이어졌다. 뉴욕타임스는 Oracle에서 Aurora PostgreSQL로 옮기는 작업을 AI 변환 에이전트와 함께 약 5개월에 끝냈다고 밝혔고 한 플랫폼은 MariaDB를 두 단계로 올려 94초와 7초 전환으로 마쳤다. pg_dump 이전 직후 통계가 없어 쿼리가 느려지는 문제와 백업 성공이 복구를 보장하지 않는다는 글이 함께 나왔다.",
-     "impact": "옮기는 일 자체보다 옮긴 뒤 성능과 복구 가능성을 확인하는 절차를 다룬 글이 많았다. AI로 찾은 버그 보고가 늘어 사람의 검토 시간이 병목이 됐다는 분석이 나왔다. 인덱스 종류와 범위를 측정으로 고르는 글도 이어졌다.",
-     "refs": [
-      "2026-10-31-plan-05",
-      "2026-10-29-plan-06",
-      "2026-10-27-plan-02",
-      "2026-10-27-plan-03",
-      "2026-10-27-plan-08",
-      "2026-10-28-plan-09"
-     ],
-     "junior": {
-      "know": [
-       "메모리보다 큰 데이터 실험에서 한 쿼리가 복원 직후 32.6초, ANALYZE 뒤 6.1초, VACUUM ANALYZE 뒤 23ms였다.",
-       "PostgreSQL 18.6 측정에서 부분 B-tree 인덱스는 301MiB 대신 1.8MiB로 같은 속도를 냈다."
-      ],
-      "do": [
-       "논리 덤프로 옮긴 뒤에는 트래픽을 받기 전에 VACUUM ANALYZE를 절차에 넣는다.",
-       "백업 성공 표시와 별개로 실제 복구 시험을 정기적으로 돌리고 걸린 시간을 기록한다."
-      ]
-     },
-     "senior": {
-      "know": [
-       "PostgreSQL 커미터는 19 안정 브랜치 커밋이 지난해 같은 기간보다 60% 넘게 늘어 출시가 늦어진 이유를 LLM으로 찾은 버그 보고 급증에서 찾았다.",
-       "뉴욕타임스는 변환 항목 약 11만 개와 Oracle SQL이 든 코드 약 600만 줄을 스키마 변환 도구와 AI 변환 에이전트로 나눠 고쳤다."
-      ],
-      "do": [
-       "메이저 업그레이드는 한 번에 건너뛸지 단계로 나눌지를 전환 시간 목표로 판단한다.",
-       "AI로 늘어난 변경량을 사람이 검토할 수 있는 크기로 나누는 절차를 정한다."
-      ]
-     }
-    },
-    "app": {
-     "thin": true,
-     "flow": "앱 결제와 연령 확인 같은 플랫폼 정책이 한 주에 함께 바뀌었다. 방미통위는 인앱결제 강제로 구글/애플에 과징금을 매기고 앱 내 외부 링크 결제 허용을 명령했다. 구글은 앱 기능을 제미나이와 검색에 연결하는 Connected Apps를 미리보기로 열었다.",
-     "impact": "결제 경로와 연령 확인 방식을 플랫폼 정책에 맞춰 다시 살펴야 할 일이 생겼다. 앱 기능을 AI 비서와 검색 안에서 부르는 연동 방식이 나오고 있다. 앱 소스에 박힌 DB 비밀번호를 AI로 찾아낸 사고도 공개됐다.",
-     "refs": [
-      "2026-10-29-it-02",
-      "2026-10-29-it-03",
-      "2026-10-29-ai-02",
-      "2026-10-31-it-03",
-      "2026-11-01-it-03",
-      "2026-10-26-plan-05"
-     ],
-     "junior": {
-      "know": [
-       "안드로이드 17은 나온 지 약 4개월이 지났지만 활성 기기의 1%였고 안드로이드 11은 여전히 10%를 넘는다.",
-       "애플비스 안드로이드 앱 소스에 고객 DB 비밀번호가 하드코딩돼 있었고 보안 연구자가 AI로 이를 찾았다."
-      ],
-      "do": [
-       "앱 코드와 설정 파일에 자격 증명이 들어 있지 않은지 배포 전에 점검한다.",
-       "새 OS 기능은 실제 사용 기기 분포를 보고 지원 범위를 정한다."
-      ]
-     },
-     "senior": {
-      "know": [
-       "방미통위는 구글에 429억 원, 애플에 208억1천만 원의 과징금을 매기고 3개월 안에 개선을 끝내라고 했다.",
-       "구글은 LiteRT의 GPU 엔진 ML Drift를 오픈소스로 공개하고 기존 TensorFlow Lite GPU delegate 업데이트를 멈췄다."
-      ],
-      "do": [
-       "외부 결제 허용에 맞춰 결제 경로를 바꿀지와 그 일정을 판단한다.",
-       "앱 기능을 AI 비서나 검색에 열지와 열 범위를 결정한다."
-      ]
-     }
-    },
-    "qa": {
-     "thin": false,
-     "flow": "AI가 만든 테스트를 모두 통과해도 요구사항이 빠지는 사례가 나왔다. 한 개발자는 요구사항 40개 중 25개만 구현된 원인을 같은 파이프라인이 요구사항과 테스트를 함께 만든 데서 찾았다. 배민은 AI 검색을 안전과 품질로 나눠 평가하고 AWS는 자연어 E2E 테스트를 건강 점수로 관리하는 방법을 소개했다.",
-     "impact": "AI 결과물을 검증하는 기준을 세우는 일이 QA 글의 중심이 됐다. 요구사항과 테스트를 같은 출처가 만들면 빠진 항목을 잡지 못한 사례가 나왔다. 테스트가 늘면서 불안정한 테스트를 점수로 관리하는 방식도 나왔다.",
-     "refs": [
-      "2026-10-30-plan-06",
-      "2026-10-31-plan-01",
-      "2026-10-29-plan-10",
-      "2026-10-29-plan-05",
-      "2026-11-01-plan-01"
-     ],
-     "junior": {
-      "know": [
-       "그 개발자는 요구사항마다 수용 조건/시나리오/테스트/코드 연결을 적는 추적표를 두어 누락을 막았다.",
-       "넥스트리는 부하 테스트 리포트로 우선순위를 정해 첫 화면 요청을 12번에서 2번으로 줄였다."
-      ],
-      "do": [
-       "테스트 케이스마다 어느 요구사항을 검증하는지 연결해 빠진 요구사항을 찾는다.",
-       "AI 기능은 반드시 지켜야 할 안전 항목과 점수로 매길 품질 항목을 나눠 시나리오를 만든다."
-      ]
-     },
-     "senior": {
-      "know": [
-       "배민은 자동 평가 도구의 사람 판정 일치율을 44.6%에서 안전 약 90%, 품질 약 96%로 올렸다.",
-       "AWS QA Studio는 통과율에서 불안정한 테스트만큼 깎은 0~100점 건강 점수와 최근 7일 불안정 테스트 순위를 보여 준다."
-      ],
-      "do": [
-       "요구사항을 만든 출처와 테스트를 만드는 출처를 나누는 검증 구조를 정한다.",
-       "자동 평가 도구를 쓰기 전에 사람 판정과의 일치율을 재는 기준을 둔다."
-      ]
-     }
-    }
-   },
-   "sources": {
-    "2026-10-26-ai-01": {
-     "title": "카드사들, '모두의 AI'에 AI 에이전트 결제 붙여 내년 상반기 출시 추진",
-     "source": "전자신문",
-     "url": "https://www.etnews.com/20261023000282",
-     "date": "2026-10-25"
-    },
-    "2026-10-26-plan-04": {
-     "title": "대한전기학회, 유출 사고 뒤 회원 계좌번호 전량 파기하고 지급 때만 받는 방식으로 변경",
-     "source": "데일리시큐",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209057",
-     "date": "2026-10-26"
-    },
-    "2026-10-26-plan-05": {
-     "title": "구글, LiteRT의 GPU 엔진 ML Drift 오픈소스 공개하고 TFLite GPU delegate 업데이트 중단",
-     "source": "InfoQ",
-     "url": "https://www.infoq.com/news/2026/10/google-ml-drift/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-     "date": "2026-10-26"
-    },
-    "2026-10-27-ai-04": {
-     "title": "중고 명품몰 더리얼리얼, 장바구니 보류를 악용한 AI 에이전트 차단",
-     "source": "The Verge",
-     "url": "https://www.theverge.com/news/1018713/meta-muse-agentic-shopping-ai-the-realreal",
-     "date": "2026-10-27"
-    },
-    "2026-10-27-plan-01": {
-     "title": "Safari 27.2 WebKit 기능: 선택한 옵션 글자를 꾸미는 ::field-content와 Grid Lanes 속성 이름 변경",
-     "source": "WebKit blog",
-     "url": "https://webkit.org/blog/18515/webkit-features-for-safari-27-2/",
-     "date": "2026-10-27"
-    },
-    "2026-10-27-plan-02": {
-     "title": "뉴욕타임스, 구독 결제 DB를 Oracle에서 Aurora PostgreSQL로 옮기는 기간을 18개월에서 5개월로",
-     "source": "AWS Database Blog",
-     "url": "https://aws.amazon.com/blogs/database/the-new-york-times-cut-oracle-migration-time-from-18-to-5-months/",
-     "date": "2026-10-27"
-    },
-    "2026-10-27-plan-03": {
-     "title": "중고 명품 플랫폼 베스티에르 콜렉티브, MariaDB 두 단계 업그레이드를 94초와 7초 전환으로 끝낸 방법",
-     "source": "AWS Database Blog",
-     "url": "https://aws.amazon.com/blogs/database/how-vestiaire-collective-achieved-near-zero-downtime-rds-for-mariadb-upgrades-with-amazon-rds-blue-green-deployments/",
-     "date": "2026-10-27"
-    },
-    "2026-10-27-plan-04": {
-     "title": "넷플릭스, 규칙 기반 장애 진단 Pensive에 AI를 더해 '원인 모름' 절반을 줄이려는 설계",
-     "source": "Netflix Tech Blog",
-     "url": "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4",
-     "date": "2026-10-27"
-    },
-    "2026-10-27-plan-07": {
-     "title": "레딧이 자체 AI 프로토타이핑 도구를 만든 이유: UX/제품 조직 전원이 쓰고 프로토타입 700개",
-     "source": "Lenny's Newsletter",
-     "url": "https://www.lennysnewsletter.com/p/why-reddit-built-its-own-ai-prototyping",
-     "date": "2026-10-26"
-    },
-    "2026-10-27-plan-08": {
-     "title": "백업이 매일 성공이어도 복구는 안 될 수 있다: PostgreSQL 복구 시험을 재야 하는 이유",
-     "source": "Planet PostgreSQL",
-     "url": "https://postgr.es/p/9A7",
-     "date": "2026-10-26"
-    },
-    "2026-10-27-plan-10": {
-     "title": "댓글 입력이 느려진 원인: 화면 전체 리렌더와 매번 JSON을 파싱하는 다국어 함수",
-     "source": "넥스트리 블로그",
-     "url": "https://www.nextree.io/react-bijeeo-ibryeogeuro-taiping-jiyeon-haegyeolhagi/",
-     "date": "2026-10-26"
-    },
-    "2026-10-27-plan-12": {
-     "title": "AI가 우리 페이지에서 무엇을 읽어 가는지 크롬 개발자 도구로 확인하는 법",
-     "source": "요즘IT",
-     "url": "https://yozm.wishket.com/magazine/detail/4006",
-     "date": "2026-10-26"
-    },
-    "2026-10-27-plan-13": {
-     "title": "루프트한자 시스템즈, 조종석 지도 앱을 실제 항공 데이터가 움직이는 프로토타입으로 시험하기",
-     "source": "Figma 블로그",
-     "url": "https://www.figma.com/blog/lufthansa-figma-make/",
-     "date": "2026-10-22"
-    },
-    "2026-10-28-plan-01": {
-     "title": "토스, 쉬운 LLM 요청부터 작은 모델로 넘겨 비용 줄인 SNAP",
-     "source": "토스 기술블로그",
-     "url": "https://toss.tech/article/snap-llm-cost-reduction",
-     "date": "2026-10-26"
-    },
-    "2026-10-28-plan-02": {
-     "title": "무신사 백엔드 개발자, AI 에이전트 여러 개를 굴려 본 뒤 찾은 한계는 세 개",
-     "source": "무신사 기술블로그",
-     "url": "https://techblog.musinsa.com/%EB%8C%80ai%EC%8B%9C%EB%8C%80%EC%97%90-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EC%8B%9D%EC%9D%98-%EB%B3%80%ED%99%94%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0-6d11e0b1fead?source=rss----f107b03c406e---4",
-     "date": "2026-10-27"
-    },
-    "2026-10-28-plan-04": {
-     "title": "아틀라시안 조사, AI로 주 10시간 이상 아낀다는 개발자 68%에서 26%로",
-     "source": "InfoQ",
-     "url": "https://www.infoq.com/news/2026/10/atlassian-devex-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-     "date": "2026-10-27"
-    },
-    "2026-10-28-plan-05": {
-     "title": "테레사 토레스, AI 평가는 결국 '좋음'을 정의하는 일",
-     "source": "Product Talk",
-     "url": "https://www.producttalk.org/defining-what-good-looks-likes-all-things-product-podcast-with-teresa-torres-petra-wille/",
-     "date": "2026-10-27"
-    },
-    "2026-10-28-plan-07": {
-     "title": "클라우드플레어, AI 모델 응답에 다른 고객 요청이 섞인 사고 원인 공개",
-     "source": "Cloudflare Blog",
-     "url": "https://blog.cloudflare.com/kv-cache-exposure-remediation/",
-     "date": "2026-10-26"
-    },
-    "2026-10-28-plan-09": {
-     "title": "PostgreSQL 인덱스 종류별 1천만 행 측정, 언제 무엇을 쓸까",
-     "source": "Planet PostgreSQL",
-     "url": "https://postgr.es/p/9zK",
-     "date": "2026-10-23"
-    },
-    "2026-10-28-plan-10": {
-     "title": "CSS-Tricks 소식 모음, scroll-state 쿼리와 앵커 포지셔닝 그리드 애니메이션",
-     "source": "CSS-Tricks",
-     "url": "https://css-tricks.com/whats-important-19/",
-     "date": "2026-10-28"
-    },
-    "2026-10-29-ai-02": {
-     "title": "구글, 앱을 제미나이와 검색에 한 번에 연결하는 Connected Apps 플랫폼 미리보기",
-     "source": "Google Keyword blog",
-     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/",
-     "date": "2026-10-29"
-    },
-    "2026-10-29-it-02": {
-     "title": "방미통위, 인앱결제 강제로 구글/애플에 과징금 637억 원, 외부결제 허용 명령",
-     "source": "연합뉴스 산업",
-     "url": "https://www.yna.co.kr/view/AKR20261028139201017",
-     "date": "2026-10-28"
-    },
-    "2026-10-29-it-03": {
-     "title": "iOS 27.2, 셀카로 성인 여부를 확인하는 연령 인증 추가",
-     "source": "MacRumors",
-     "url": "https://www.macrumors.com/2026/10/28/ios-27-2-adds-selfie-based-age-verification/",
-     "date": "2026-10-28"
-    },
-    "2026-10-29-plan-01": {
-     "title": "Next.js 16.4, AI 에이전트가 번들을 분석하고 줄이는 next-bundle-optimizer 스킬 추가",
-     "source": "Next.js blog",
-     "url": "https://nextjs.org/blog/ship-less-javascript-with-ai",
-     "date": "2026-10-29"
-    },
-    "2026-10-29-plan-05": {
-     "title": "부하 테스트 결과로 우선순위를 정해 N+1 조회를 걷어낸 성능 개선기",
-     "source": "넥스트리 블로그",
-     "url": "https://www.nextree.io/seongneung-teseuteu-gyeolgwareul-bogo-n-1eul-geodeonaeda/",
-     "date": "2026-10-28"
-    },
-    "2026-10-29-plan-06": {
-     "title": "pg_dump로 옮긴 직후 PostgreSQL이 느린 이유와 VACUUM ANALYZE를 이전 절차에 넣어야 하는 까닭",
-     "source": "Planet PostgreSQL",
-     "url": "https://postgr.es/p/9Af",
-     "date": "2026-10-28"
-    },
-    "2026-10-29-plan-08": {
-     "title": "피그마 코드 레이어 오픈 베타, 여섯 팀이 프로토타입에 쓴 방법",
-     "source": "Figma 블로그",
-     "url": "https://www.figma.com/blog/6-ways-teams-are-experimenting-with-code-layers/",
-     "date": "2026-10-24"
-    },
-    "2026-10-29-plan-09": {
-     "title": "이커머스 다크 패턴이 전환율에 남기는 비용과 피해야 할 화면 유형",
-     "source": "Baymard Institute",
-     "url": "https://baymard.com/blog/dark-deceptive-patterns-ecommerce-ux",
-     "date": "2026-10-20"
-    },
-    "2026-10-29-plan-10": {
-     "title": "자연어 E2E 테스트를 조직 전체로 넓힐 때: 앱 단위 묶음, 건강 점수, 팀별 권한",
-     "source": "AWS Machine Learning Blog",
-     "url": "https://aws.amazon.com/blogs/machine-learning/accelerating-software-delivery-with-agentic-qa-automation-using-amazon-nova-act-part-3/",
-     "date": "2026-10-29"
-    },
-    "2026-10-29-plan-11": {
-     "title": "빗썸, 흩어진 모니터링을 한 화면으로 모으고 AI로 장애 원인 찾기",
-     "source": "바이라인네트워크",
-     "url": "https://byline.network/2026/10/1028-12/",
-     "date": "2026-10-28"
-    },
-    "2026-10-30-ai-06": {
-     "title": "아마존 알렉사에 쇼핑 기능 100개 넘게 추가: 정기배송/배송 요청까지",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/10/29/amazon-updates-alexa-to-help-you-manage-shopping-lists-and-subscriptions-and-update-delivery-instructions/",
-     "date": "2026-10-29"
-    },
-    "2026-10-30-it-03": {
-     "title": "개인정보위, 고객센터 9곳 점검: 이름만으로 주소 조회, 상담 화면 마스킹 없음",
-     "source": "데일리시큐",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209169",
-     "date": "2026-10-29"
-    },
-    "2026-10-30-it-06": {
-     "title": "진에어, 회원정보 조회 API 공격으로 1,454명 정보 유출",
-     "source": "데일리시큐",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209172",
-     "date": "2026-10-29"
-    },
-    "2026-10-30-plan-01": {
-     "title": "구글 OAuth, 토큰 탈취를 막는 DPoP 지원 시작",
-     "source": "InfoQ",
-     "url": "https://www.infoq.com/news/2026/10/google-dpop-oauth2/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-     "date": "2026-10-30"
-    },
-    "2026-10-30-plan-03": {
-     "title": "자막이 있다고 접근성을 지킨 것은 아니다",
-     "source": "WebAIM blog",
-     "url": "https://webaim.org/blog/captioned-doesnt-always-mean-accessible/",
-     "date": "2026-10-30"
-    },
-    "2026-10-30-plan-04": {
-     "title": "올리브영 PM 두 명이 AI로 바꾼 업무 방식",
-     "source": "올리브영 기술블로그",
-     "url": "https://oliveyoung.tech/2026-10-29/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81-pm%EC%9D%B4-ai%EC%99%80-%ED%95%A8%EA%BB%98-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EC%8B%9D/",
-     "date": "2026-10-29"
-    },
-    "2026-10-30-plan-05": {
-     "title": "AI 진단 서비스의 신뢰도를 높인 방법은 AI에게 덜 맡기는 것",
-     "source": "요즘IT",
-     "url": "https://yozm.wishket.com/magazine/detail/4014",
-     "date": "2026-10-29"
-    },
-    "2026-10-30-plan-06": {
-     "title": "테스트는 다 통과했는데 요구사항 40개 중 25개만 구현됐다",
-     "source": "요즘IT",
-     "url": "https://yozm.wishket.com/magazine/detail/4012",
-     "date": "2026-10-28"
-    },
-    "2026-10-30-plan-08": {
-     "title": "배민이 라이더를 명이 아니라 시간으로 세는 이유",
-     "source": "바이라인네트워크",
-     "url": "https://byline.network/2026/10/28_29182737-2/",
-     "date": "2026-10-29"
-    },
-    "2026-10-31-ai-01": {
-     "title": "Cursor 마켓플레이스의 공식 Claude Code 확장 2.1.313에서 백도어 발견",
-     "source": "GeekNews / Phorion",
-     "url": "https://news.hada.io/topic?id=36295",
-     "date": "2026-10-31"
-    },
-    "2026-10-31-ai-04": {
-     "title": "도어대시, 외부 AI 에이전트 주문은 아직 '수백 건' 수준",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/10/30/doordash-said-its-only-received-several-hundred-orders-from-ai-agents/",
-     "date": "2026-10-30"
-    },
-    "2026-10-31-it-03": {
-     "title": "안드로이드 17 점유율 1%, 안드로이드 16은 25% 넘어",
-     "source": "9to5Google",
-     "url": "https://9to5google.com/2026/10/30/android-17-is-on-1-of-devices-after-four-months-android-16-on-over-25/",
-     "date": "2026-10-30"
-    },
-    "2026-10-31-it-05": {
-     "title": "현대이지웰, 회원정보 조회 API로 개인정보 유출",
-     "source": "연합뉴스 산업",
-     "url": "https://www.yna.co.kr/view/AKR20261030179900030",
-     "date": "2026-10-30"
-    },
-    "2026-10-31-it-06": {
-     "title": "수탁사 해킹으로 위탁한 언론사 구독자 정보 526건도 유출",
-     "source": "데일리시큐",
-     "url": "https://www.dailysecu.com/news/articleView.html?idxno=209196",
-     "date": "2026-10-30"
-    },
-    "2026-10-31-plan-01": {
-     "title": "답이 매번 다른 AI 검색, 배민은 정책을 세 갈래로 나누고 안전과 품질을 따로 쟀다",
-     "source": "바이라인네트워크",
-     "url": "https://byline.network/2026/10/28_219288733/",
-     "date": "2026-10-30"
-    },
-    "2026-10-31-plan-02": {
-     "title": "도어대시, 장보기 재주문 응답을 16초에서 2초로 줄인 방법",
-     "source": "InfoQ",
-     "url": "https://www.infoq.com/news/2026/10/doordash-ai-grocery-reorder/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-     "date": "2026-10-30"
-    },
-    "2026-10-31-plan-05": {
-     "title": "PostgreSQL 19 출시가 늦어진 이유: LLM이 찾아낸 버그",
-     "source": "Planet PostgreSQL",
-     "url": "https://postgr.es/p/9AC",
-     "date": "2026-10-31"
-    },
-    "2026-10-31-plan-07": {
-     "title": "Figma가 디자인 편집 전용 모델을 학습시킨 방법",
-     "source": "Figma 블로그",
-     "url": "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
-     "date": "2026-10-30"
-    },
-    "2026-11-01-it-03": {
-     "title": "애플비스 앱에 고객 DB 비밀번호가 박혀 있어 회원 개인정보 노출",
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/10/30/applebees-exposed-customers-personal-data-after-leaving-database-password-in-app/",
-     "date": "2026-10-31"
-    },
-    "2026-11-01-plan-01": {
-     "title": "구글, AI 보안 에이전트 PageBreak로 자사 웹 앱 XSS 취약점 500개 넘게 찾아",
-     "source": "InfoQ",
-     "url": "https://www.infoq.com/news/2026/10/google-pagebreak-security-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-     "date": "2026-10-31"
-    },
-    "2026-11-01-plan-02": {
-     "title": "ChatGPT 공유 링크를 여는 것만으로 열람자 세션에서 스크립트가 실행된 취약점",
-     "source": "GeekNews / Parameter",
-     "url": "https://news.hada.io/topic?id=36338&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "date": "2026-11-01"
-    },
-    "2026-11-01-plan-03": {
-     "title": "NN/g, AI 중심 개발 방식에서 UX가 '맥락 제공'으로만 밀려나는 위험을 짚다",
-     "source": "Nielsen Norman Group",
-     "url": "https://www.nngroup.com/articles/ux-agentic-software-factories/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-     "date": "2026-10-31"
-    },
-    "2026-11-01-plan-04": {
-     "title": "스트라이프, 거래처 대금 10억 달러를 자체 지급 상품으로 옮기며 얻은 교훈",
-     "source": "Stripe blog",
-     "url": "https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts",
-     "date": "2026-10-30"
     }
    }
   }
